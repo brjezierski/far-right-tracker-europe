@@ -54,7 +54,7 @@
         "JA21",
         "Party for Freedom"
       ],
-      "latestSupport": 47.54
+      "latestSupport": 45.83
     },
     "GR": {
       "country": "Greece",
@@ -246,7 +246,7 @@
       "activeParties": [
         "Conservative People's Party of Estonia"
       ],
-      "latestSupport": 12.94
+      "latestSupport": 13.02
     },
     "PT": {
       "country": "Portugal",
@@ -275,7 +275,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.59
+      "latestSupport": 39.57
     },
     "LU": {
       "country": "Luxembourg",
@@ -392,7 +392,7 @@
         "Se Acabó La Fiesta",
         "Vox"
       ],
-      "latestSupport": 18.26
+      "latestSupport": 17.509999999999998
     },
     "FR": {
       "country": "France",
@@ -572,5 +572,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-11-28T04:42:05Z"
+  "updatedAt": "2026-11-29T03:42:18Z"
 }
