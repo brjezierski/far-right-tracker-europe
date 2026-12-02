@@ -1,73 +1,5 @@
 {
   "countries": {
-    "DK": {
-      "country": "Denmark",
-      "iso2": "DK",
-      "parties": [
-        "Citizens' Party",
-        "Danish People's Party",
-        "Denmark Democrats",
-        "New Right",
-        "Stram Kurs"
-      ],
-      "activeParties": [
-        "Citizens' Party",
-        "Danish People's Party",
-        "Denmark Democrats"
-      ],
-      "latestSupport": 17.62
-    },
-    "XK": {
-      "country": "Kosovo",
-      "iso2": "XK",
-      "parties": [
-        "Alliance for the Future of Kosovo",
-        "Democratic Party of Kosovo"
-      ],
-      "activeParties": [
-        "Alliance for the Future of Kosovo",
-        "Democratic Party of Kosovo"
-      ],
-      "latestSupport": 28.09
-    },
-    "ME": {
-      "country": "Montenegro",
-      "iso2": "ME",
-      "parties": [
-        "For the Future of Montenegro"
-      ],
-      "activeParties": [
-        "For the Future of Montenegro"
-      ],
-      "latestSupport": 20.66
-    },
-    "EE": {
-      "country": "Estonia",
-      "iso2": "EE",
-      "parties": [
-        "Conservative People's Party of Estonia"
-      ],
-      "activeParties": [
-        "Conservative People's Party of Estonia"
-      ],
-      "latestSupport": 13.02
-    },
-    "NL": {
-      "country": "Netherlands",
-      "iso2": "NL",
-      "parties": [
-        "Belang van Nederland",
-        "Forum for Democracy",
-        "JA21",
-        "Party for Freedom"
-      ],
-      "activeParties": [
-        "Forum for Democracy",
-        "JA21",
-        "Party for Freedom"
-      ],
-      "latestSupport": 45.83
-    },
     "DE": {
       "country": "Germany",
       "iso2": "DE",
@@ -79,46 +11,17 @@
       ],
       "latestSupport": 27.4
     },
-    "IT": {
-      "country": "Italy",
-      "iso2": "IT",
+    "FI": {
+      "country": "Finland",
+      "iso2": "FI",
       "parties": [
-        "Brothers of Italy",
-        "CasaPound",
-        "Italexit",
-        "Lega",
-        "Lega Nord",
-        "National Future"
+        "Finnish Reform Movement",
+        "Finns Party"
       ],
       "activeParties": [
-        "Brothers of Italy",
-        "Lega",
-        "National Future"
+        "Finns Party"
       ],
-      "latestSupport": 39.72
-    },
-    "AT": {
-      "country": "Austria",
-      "iso2": "AT",
-      "parties": [
-        "Freedom Party of Austria",
-        "Team HC Strache - Alliance for Austria"
-      ],
-      "activeParties": [
-        "Freedom Party of Austria"
-      ],
-      "latestSupport": 39.0
-    },
-    "IS": {
-      "country": "Iceland",
-      "iso2": "IS",
-      "parties": [
-        "Centre Party"
-      ],
-      "activeParties": [
-        "Centre Party"
-      ],
-      "latestSupport": 17.28
+      "latestSupport": 15.78
     },
     "RO": {
       "country": "Romania",
@@ -137,30 +40,52 @@
       ],
       "latestSupport": 39.77
     },
-    "IE": {
-      "country": "Ireland",
-      "iso2": "IE",
+    "NL": {
+      "country": "Netherlands",
+      "iso2": "NL",
       "parties": [
-        "Renua"
-      ],
-      "activeParties": [],
-      "latestSupport": 0.0
-    },
-    "LV": {
-      "country": "Latvia",
-      "iso2": "LV",
-      "parties": [
-        "Latvia First",
-        "National Alliance",
-        "National Power Unity",
-        "Rising Sun for Latvia"
+        "Belang van Nederland",
+        "Forum for Democracy",
+        "JA21",
+        "Party for Freedom"
       ],
       "activeParties": [
-        "Latvia First",
-        "National Alliance",
-        "Rising Sun for Latvia"
+        "Forum for Democracy",
+        "JA21",
+        "Party for Freedom"
       ],
-      "latestSupport": 22.720000000000002
+      "latestSupport": 45.03
+    },
+    "GR": {
+      "country": "Greece",
+      "iso2": "GR",
+      "parties": [
+        "Golden Dawn",
+        "Greek Solution",
+        "Independent Greeks",
+        "National Party - Greeks",
+        "Niki",
+        "Spartans",
+        "Voice of Reason"
+      ],
+      "activeParties": [
+        "Greek Solution",
+        "Niki",
+        "Voice of Reason"
+      ],
+      "latestSupport": 11.94
+    },
+    "AT": {
+      "country": "Austria",
+      "iso2": "AT",
+      "parties": [
+        "Freedom Party of Austria",
+        "Team HC Strache - Alliance for Austria"
+      ],
+      "activeParties": [
+        "Freedom Party of Austria"
+      ],
+      "latestSupport": 39.0
     },
     "MD": {
       "country": "Moldova",
@@ -168,120 +93,6 @@
       "parties": [
         "Șor Party"
       ],
-      "activeParties": [],
-      "latestSupport": 0.0
-    },
-    "AM": {
-      "country": "Armenia",
-      "iso2": "AM",
-      "parties": [
-        "Republican Party of Armenia",
-        "Sasna Tsrer Pan-Armenian Party"
-      ],
-      "activeParties": [],
-      "latestSupport": 0.0
-    },
-    "ES": {
-      "country": "Spain",
-      "iso2": "ES",
-      "parties": [
-        "Catalan Alliance",
-        "Se Acabó La Fiesta",
-        "Vox"
-      ],
-      "activeParties": [
-        "Se Acabó La Fiesta",
-        "Vox"
-      ],
-      "latestSupport": 17.82
-    },
-    "BE": {
-      "country": "Belgium",
-      "iso2": "BE",
-      "parties": [
-        "Vlaams Belang"
-      ],
-      "activeParties": [
-        "Vlaams Belang"
-      ],
-      "latestSupport": 24.9
-    },
-    "TR": {
-      "country": "Turkey",
-      "iso2": "TR",
-      "parties": [
-        "Good Party",
-        "Justice and Development Party",
-        "Nationalist Movement Party",
-        "New Welfare Party",
-        "Victory Party"
-      ],
-      "activeParties": [
-        "Good Party",
-        "Justice and Development Party",
-        "Nationalist Movement Party",
-        "New Welfare Party",
-        "Victory Party"
-      ],
-      "latestSupport": 54.49
-    },
-    "NO": {
-      "country": "Norway",
-      "iso2": "NO",
-      "parties": [
-        "Progress Party"
-      ],
-      "activeParties": [
-        "Progress Party"
-      ],
-      "latestSupport": 33.9
-    },
-    "PL": {
-      "country": "Poland",
-      "iso2": "PL",
-      "parties": [
-        "Confederation Liberty and Independence",
-        "Confederation of the Polish Crown",
-        "Law and Justice",
-        "New Hope",
-        "There is One Poland",
-        "United Right"
-      ],
-      "activeParties": [
-        "Confederation Liberty and Independence",
-        "Confederation of the Polish Crown",
-        "Law and Justice"
-      ],
-      "latestSupport": 42.17
-    },
-    "CY": {
-      "country": "Cyprus",
-      "iso2": "CY",
-      "parties": [
-        "ELAM",
-        "Solidarity Movement"
-      ],
-      "activeParties": [
-        "ELAM",
-        "Solidarity Movement"
-      ],
-      "latestSupport": 8.26
-    },
-    "SE": {
-      "country": "Sweden",
-      "iso2": "SE",
-      "parties": [
-        "Sweden Democrats"
-      ],
-      "activeParties": [
-        "Sweden Democrats"
-      ],
-      "latestSupport": 18.96
-    },
-    "AL": {
-      "country": "Albania",
-      "iso2": "AL",
-      "parties": [],
       "activeParties": [],
       "latestSupport": 0.0
     },
@@ -305,51 +116,166 @@
       ],
       "latestSupport": 12.24
     },
-    "SI": {
-      "country": "Slovenia",
-      "iso2": "SI",
+    "NO": {
+      "country": "Norway",
+      "iso2": "NO",
       "parties": [
-        "Slovenian Democratic Party",
-        "Slovenian National Party"
+        "Progress Party"
       ],
       "activeParties": [
-        "Slovenian Democratic Party",
-        "Slovenian National Party"
+        "Progress Party"
       ],
-      "latestSupport": 29.799999999999997
+      "latestSupport": 33.9
     },
-    "HR": {
-      "country": "Croatia",
-      "iso2": "HR",
+    "GE": {
+      "country": "Georgia",
+      "iso2": "GE",
       "parties": [
-        "Croatian Growth",
-        "Croatian Sovereignists",
-        "Home and National Rally",
-        "Homeland Movement",
-        "Independents for Croatia",
-        "The Bridge"
+        "Alliance of Patriots of Georgia",
+        "Democratic Movement - United Georgia",
+        "Georgian Dream"
       ],
       "activeParties": [
-        "Croatian Sovereignists",
-        "Home and National Rally",
-        "Homeland Movement",
-        "The Bridge"
+        "Alliance of Patriots of Georgia",
+        "Georgian Dream"
       ],
-      "latestSupport": 14.22
+      "latestSupport": 40.35
     },
-    "UA": {
-      "country": "Ukraine",
-      "iso2": "UA",
+    "HU": {
+      "country": "Hungary",
+      "iso2": "HU",
       "parties": [
-        "National Corps",
-        "Right Sector",
-        "Svoboda"
+        "Fidesz-KDNP",
+        "Jobbik",
+        "Our Homeland Movement"
       ],
       "activeParties": [
-        "National Corps",
-        "Svoboda"
+        "Fidesz-KDNP",
+        "Our Homeland Movement"
       ],
-      "latestSupport": 6.24
+      "latestSupport": 32.3
+    },
+    "MK": {
+      "country": "North Macedonia",
+      "iso2": "MK",
+      "parties": [],
+      "activeParties": [],
+      "latestSupport": 0.0
+    },
+    "PL": {
+      "country": "Poland",
+      "iso2": "PL",
+      "parties": [
+        "Confederation Liberty and Independence",
+        "Confederation of the Polish Crown",
+        "Law and Justice",
+        "New Hope",
+        "There is One Poland",
+        "United Right"
+      ],
+      "activeParties": [
+        "Confederation Liberty and Independence",
+        "Confederation of the Polish Crown",
+        "Law and Justice"
+      ],
+      "latestSupport": 42.31
+    },
+    "IS": {
+      "country": "Iceland",
+      "iso2": "IS",
+      "parties": [
+        "Centre Party"
+      ],
+      "activeParties": [
+        "Centre Party"
+      ],
+      "latestSupport": 17.28
+    },
+    "BE": {
+      "country": "Belgium",
+      "iso2": "BE",
+      "parties": [
+        "Vlaams Belang"
+      ],
+      "activeParties": [
+        "Vlaams Belang"
+      ],
+      "latestSupport": 24.9
+    },
+    "AL": {
+      "country": "Albania",
+      "iso2": "AL",
+      "parties": [],
+      "activeParties": [],
+      "latestSupport": 0.0
+    },
+    "LT": {
+      "country": "Lithuania",
+      "iso2": "LT",
+      "parties": [
+        "Dawn of Nemunas",
+        "Electoral Action of Poles in Lithuania - Christian Families Alliance",
+        "National Alliance",
+        "People and Justice Union"
+      ],
+      "activeParties": [
+        "Dawn of Nemunas",
+        "Electoral Action of Poles in Lithuania - Christian Families Alliance",
+        "National Alliance",
+        "People and Justice Union"
+      ],
+      "latestSupport": 23.24
+    },
+    "SE": {
+      "country": "Sweden",
+      "iso2": "SE",
+      "parties": [
+        "Sweden Democrats"
+      ],
+      "activeParties": [
+        "Sweden Democrats"
+      ],
+      "latestSupport": 21.86
+    },
+    "EE": {
+      "country": "Estonia",
+      "iso2": "EE",
+      "parties": [
+        "Conservative People's Party of Estonia"
+      ],
+      "activeParties": [
+        "Conservative People's Party of Estonia"
+      ],
+      "latestSupport": 12.94
+    },
+    "PT": {
+      "country": "Portugal",
+      "iso2": "PT",
+      "parties": [
+        "Chega"
+      ],
+      "activeParties": [
+        "Chega"
+      ],
+      "latestSupport": 25.76
+    },
+    "IT": {
+      "country": "Italy",
+      "iso2": "IT",
+      "parties": [
+        "Brothers of Italy",
+        "CasaPound",
+        "Italexit",
+        "Lega",
+        "Lega Nord",
+        "National Future"
+      ],
+      "activeParties": [
+        "Brothers of Italy",
+        "Lega",
+        "National Future"
+      ],
+      "latestSupport": 39.63
     },
     "LU": {
       "country": "Luxembourg",
@@ -371,70 +297,63 @@
       "activeParties": [],
       "latestSupport": 0.0
     },
-    "PT": {
-      "country": "Portugal",
-      "iso2": "PT",
+    "XK": {
+      "country": "Kosovo",
+      "iso2": "XK",
       "parties": [
-        "Chega"
+        "Alliance for the Future of Kosovo",
+        "Democratic Party of Kosovo"
       ],
       "activeParties": [
-        "Chega"
+        "Alliance for the Future of Kosovo",
+        "Democratic Party of Kosovo"
       ],
-      "latestSupport": 25.76
+      "latestSupport": 28.09
     },
-    "GR": {
-      "country": "Greece",
-      "iso2": "GR",
+    "HR": {
+      "country": "Croatia",
+      "iso2": "HR",
       "parties": [
-        "Golden Dawn",
-        "Greek Solution",
-        "Independent Greeks",
-        "National Party - Greeks",
-        "Niki",
-        "Spartans",
-        "Voice of Reason"
+        "Croatian Growth",
+        "Croatian Sovereignists",
+        "Home and National Rally",
+        "Homeland Movement",
+        "Independents for Croatia",
+        "The Bridge"
       ],
       "activeParties": [
-        "Greek Solution",
-        "Niki",
-        "Voice of Reason"
+        "Croatian Sovereignists",
+        "Home and National Rally",
+        "Homeland Movement",
+        "The Bridge"
       ],
-      "latestSupport": 11.94
+      "latestSupport": 14.22
     },
-    "HU": {
-      "country": "Hungary",
-      "iso2": "HU",
+    "AM": {
+      "country": "Armenia",
+      "iso2": "AM",
       "parties": [
-        "Fidesz-KDNP",
-        "Jobbik",
-        "Our Homeland Movement"
+        "Republican Party of Armenia",
+        "Sasna Tsrer Pan-Armenian Party"
       ],
-      "activeParties": [
-        "Fidesz-KDNP",
-        "Our Homeland Movement"
-      ],
-      "latestSupport": 32.3
+      "activeParties": [],
+      "latestSupport": 0.0
     },
-    "CZ": {
-      "country": "Czech Republic",
-      "iso2": "CZ",
+    "LV": {
+      "country": "Latvia",
+      "iso2": "LV",
       "parties": [
-        "ANO 2011",
-        "Dawn - National Coalition",
-        "Freedom and Direct Democracy",
-        "Motorists for Themselves",
-        "Realists",
-        "Svobodní",
-        "Tricolour"
+        "Latvia First",
+        "National Alliance",
+        "National Power Unity",
+        "Rising Sun for Latvia"
       ],
       "activeParties": [
-        "ANO 2011",
-        "Freedom and Direct Democracy",
-        "Motorists for Themselves",
-        "Svobodní",
-        "Tricolour"
+        "Latvia First",
+        "National Alliance",
+        "Rising Sun for Latvia"
       ],
-      "latestSupport": 44.24
+      "latestSupport": 22.720000000000002
     },
     "CH": {
       "country": "Switzerland",
@@ -447,26 +366,78 @@
       ],
       "latestSupport": 28.38
     },
-    "MK": {
-      "country": "North Macedonia",
-      "iso2": "MK",
-      "parties": [],
-      "activeParties": [],
-      "latestSupport": 0.0
-    },
-    "GE": {
-      "country": "Georgia",
-      "iso2": "GE",
+    "GB": {
+      "country": "United Kingdom",
+      "iso2": "GB",
       "parties": [
-        "Alliance of Patriots of Georgia",
-        "Democratic Movement - United Georgia",
-        "Georgian Dream"
+        "Reform UK",
+        "Restore Britain",
+        "UK Independence Party"
       ],
       "activeParties": [
-        "Alliance of Patriots of Georgia",
-        "Georgian Dream"
+        "Reform UK",
+        "Restore Britain"
       ],
-      "latestSupport": 40.35
+      "latestSupport": 25.27
+    },
+    "ES": {
+      "country": "Spain",
+      "iso2": "ES",
+      "parties": [
+        "Catalan Alliance",
+        "Se Acabó La Fiesta",
+        "Vox"
+      ],
+      "activeParties": [
+        "Se Acabó La Fiesta",
+        "Vox"
+      ],
+      "latestSupport": 17.82
+    },
+    "FR": {
+      "country": "France",
+      "iso2": "FR",
+      "parties": [
+        "Debout la France",
+        "Rassemblement National",
+        "Reconquête"
+      ],
+      "activeParties": [
+        "Debout la France",
+        "Rassemblement National",
+        "Reconquête"
+      ],
+      "latestSupport": 36.379999999999995
+    },
+    "ME": {
+      "country": "Montenegro",
+      "iso2": "ME",
+      "parties": [
+        "For the Future of Montenegro"
+      ],
+      "activeParties": [
+        "For the Future of Montenegro"
+      ],
+      "latestSupport": 20.66
+    },
+    "TR": {
+      "country": "Turkey",
+      "iso2": "TR",
+      "parties": [
+        "Good Party",
+        "Justice and Development Party",
+        "Nationalist Movement Party",
+        "New Welfare Party",
+        "Victory Party"
+      ],
+      "activeParties": [
+        "Good Party",
+        "Justice and Development Party",
+        "Nationalist Movement Party",
+        "New Welfare Party",
+        "Victory Party"
+      ],
+      "latestSupport": 54.49
     },
     "RS": {
       "country": "Serbia",
@@ -488,20 +459,92 @@
       ],
       "latestSupport": 2.26
     },
-    "FR": {
-      "country": "France",
-      "iso2": "FR",
+    "DK": {
+      "country": "Denmark",
+      "iso2": "DK",
       "parties": [
-        "Debout la France",
-        "Rassemblement National",
-        "Reconquête"
+        "Citizens' Party",
+        "Danish People's Party",
+        "Denmark Democrats",
+        "New Right",
+        "Stram Kurs"
       ],
       "activeParties": [
-        "Debout la France",
-        "Rassemblement National",
-        "Reconquête"
+        "Citizens' Party",
+        "Danish People's Party",
+        "Denmark Democrats"
       ],
-      "latestSupport": 37.05
+      "latestSupport": 17.62
+    },
+    "UA": {
+      "country": "Ukraine",
+      "iso2": "UA",
+      "parties": [
+        "National Corps",
+        "Right Sector",
+        "Svoboda"
+      ],
+      "activeParties": [
+        "National Corps",
+        "Svoboda"
+      ],
+      "latestSupport": 6.24
+    },
+    "IE": {
+      "country": "Ireland",
+      "iso2": "IE",
+      "parties": [
+        "Renua"
+      ],
+      "activeParties": [],
+      "latestSupport": 0.0
+    },
+    "SI": {
+      "country": "Slovenia",
+      "iso2": "SI",
+      "parties": [
+        "Slovenian Democratic Party",
+        "Slovenian National Party"
+      ],
+      "activeParties": [
+        "Slovenian Democratic Party",
+        "Slovenian National Party"
+      ],
+      "latestSupport": 29.799999999999997
+    },
+    "CY": {
+      "country": "Cyprus",
+      "iso2": "CY",
+      "parties": [
+        "ELAM",
+        "Solidarity Movement"
+      ],
+      "activeParties": [
+        "ELAM",
+        "Solidarity Movement"
+      ],
+      "latestSupport": 8.26
+    },
+    "CZ": {
+      "country": "Czech Republic",
+      "iso2": "CZ",
+      "parties": [
+        "ANO 2011",
+        "Dawn - National Coalition",
+        "Freedom and Direct Democracy",
+        "Motorists for Themselves",
+        "Realists",
+        "Svobodní",
+        "Tricolour"
+      ],
+      "activeParties": [
+        "ANO 2011",
+        "Freedom and Direct Democracy",
+        "Motorists for Themselves",
+        "Svobodní",
+        "Tricolour"
+      ],
+      "latestSupport": 44.24
     },
     "SK": {
       "country": "Slovakia",
@@ -525,52 +568,9 @@
         "Slovakia",
         "We Are Family"
       ],
-      "latestSupport": 32.21
-    },
-    "GB": {
-      "country": "United Kingdom",
-      "iso2": "GB",
-      "parties": [
-        "Reform UK",
-        "Restore Britain",
-        "UK Independence Party"
-      ],
-      "activeParties": [
-        "Reform UK",
-        "Restore Britain"
-      ],
-      "latestSupport": 25.270000000000003
-    },
-    "LT": {
-      "country": "Lithuania",
-      "iso2": "LT",
-      "parties": [
-        "Dawn of Nemunas",
-        "Electoral Action of Poles in Lithuania - Christian Families Alliance",
-        "National Alliance",
-        "People and Justice Union"
-      ],
-      "activeParties": [
-        "Dawn of Nemunas",
-        "Electoral Action of Poles in Lithuania - Christian Families Alliance",
-        "National Alliance",
-        "People and Justice Union"
-      ],
-      "latestSupport": 23.24
-    },
-    "FI": {
-      "country": "Finland",
-      "iso2": "FI",
-      "parties": [
-        "Finnish Reform Movement",
-        "Finns Party"
-      ],
-      "activeParties": [
-        "Finns Party"
-      ],
-      "latestSupport": 15.78
+      "latestSupport": 32.13999999999999
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-01T11:41:49Z"
+  "updatedAt": "2026-12-02T18:09:49Z"
 }
