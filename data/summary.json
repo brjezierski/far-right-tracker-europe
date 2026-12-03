@@ -9,7 +9,7 @@
       "activeParties": [
         "Alternative for Germany"
       ],
-      "latestSupport": 27.4
+      "latestSupport": 27.8
     },
     "FI": {
       "country": "Finland",
@@ -21,7 +21,7 @@
       "activeParties": [
         "Finns Party"
       ],
-      "latestSupport": 15.78
+      "latestSupport": 16.16
     },
     "RO": {
       "country": "Romania",
@@ -73,7 +73,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 11.94
+      "latestSupport": 12.09
     },
     "AT": {
       "country": "Austria",
@@ -114,7 +114,7 @@
         "Revival",
         "Velichie"
       ],
-      "latestSupport": 12.24
+      "latestSupport": 12.42
     },
     "NO": {
       "country": "Norway",
@@ -125,7 +125,7 @@
       "activeParties": [
         "Progress Party"
       ],
-      "latestSupport": 33.9
+      "latestSupport": 32.18
     },
     "GE": {
       "country": "Georgia",
@@ -235,7 +235,7 @@
       "activeParties": [
         "Sweden Democrats"
       ],
-      "latestSupport": 21.86
+      "latestSupport": 22.0
     },
     "EE": {
       "country": "Estonia",
@@ -275,7 +275,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.63
+      "latestSupport": 39.56
     },
     "LU": {
       "country": "Luxembourg",
@@ -378,7 +378,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 25.27
+      "latestSupport": 25.799999999999997
     },
     "ES": {
       "country": "Spain",
@@ -510,7 +510,7 @@
         "Slovenian Democratic Party",
         "Slovenian National Party"
       ],
-      "latestSupport": 29.799999999999997
+      "latestSupport": 30.36
     },
     "CY": {
       "country": "Cyprus",
@@ -572,5 +572,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-02T18:09:49Z"
+  "updatedAt": "2026-12-03T22:07:44Z"
 }

@@ -49,6 +49,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2017-06-04,American Eye,Democratic Party of Albania,29.2,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2017-06-07,IPR + Ora News,Democratic Party of Albania,37.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2017-06-19,IPR + Ora News,Democratic Party of Albania,33.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
+2020-11-27,Piepoli + Report TV,Democratic Party of Albania,30.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-01-13,MRB + Euronews Albania,Democratic Party of Albania,28.2,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-01-22,Piepoli + Report TV,Democratic Party of Albania,31.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-02-12,MRB + Euronews Albania,Democratic Party of Albania,30.6,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
@@ -56,21 +57,20 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2021-02-18,Piepoli + Report TV,Democratic Party of Albania,33.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-02-23,NOTO Sondaggi + Ora News,Democratic Party of Albania,34.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-03-08,GeoCartography + T7&GE,Democratic Party of Albania,42.55,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
-2021-03-09,IPSOS + Top Channel,Democratic Party of Albania,40.6,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-03-09,MRB + Euronews Albania,Democratic Party of Albania,30.8,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
+2021-03-09,IPSOS + Top Channel,Democratic Party of Albania,40.6,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-03-17,Piepoli + Report TV,Democratic Party of Albania,37.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-03-22,NOTO Sondaggi + Ora News,Democratic Party of Albania,41.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-03-28,Piepoli + Report TV,Democratic Party of Albania,38.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
-2021-03-31,IPSOS + Top Channel,Democratic Party of Albania,39.3,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-03-31,MRB + Euronews Albania,Democratic Party of Albania,35.4,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
+2021-03-31,IPSOS + Top Channel,Democratic Party of Albania,39.3,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-04-06,NOTO Sondaggi + Ora News,Democratic Party of Albania,42.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-04-09,Smith Research & Consulting,Democratic Party of Albania,44.7,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-04-15,MRB + Euronews Albania,Democratic Party of Albania,36.8,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
-2021-04-19,Flame Tree Advisors + Syri TV,Democratic Party of Albania,47.1,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-04-19,NOTO Sondaggi + Ora News,Democratic Party of Albania,42.5,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
+2021-04-19,Flame Tree Advisors + Syri TV,Democratic Party of Albania,47.1,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-04-20,IPSOS + Top Channel,Democratic Party of Albania,43.6,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2021-04-23,Smith Research & Consulting,Democratic Party of Albania,46.1,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
-2021-11-27,Piepoli + Report TV,Democratic Party of Albania,30.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2022-02-13,Eduart Zaloshnja + Report TV,Democratic Party of Albania,38.0,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2022-02-25,MRB-Hellas + Euronews Albania,Democratic Party of Albania,32.2,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
 2024-10-17,Eduard Zaloshnja + Report TV,Democratic Party of Albania,30.2,Centre-right to right-wing,Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democratic_Party_of_Albania
@@ -127,6 +127,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2017-06-04,American Eye,Freedom Party of Albania,6.4,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2017-06-07,IPR + Ora News,Freedom Party of Albania,13.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2017-06-19,IPR + Ora News,Freedom Party of Albania,13.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
+2020-11-27,Piepoli + Report TV,Freedom Party of Albania,2.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-01-13,MRB + Euronews Albania,Freedom Party of Albania,10.3,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-01-22,Piepoli + Report TV,Freedom Party of Albania,4.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-02-12,MRB + Euronews Albania,Freedom Party of Albania,9.1,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
@@ -134,22 +135,21 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2021-02-18,Piepoli + Report TV,Freedom Party of Albania,4.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-02-23,NOTO Sondaggi + Ora News,Freedom Party of Albania,8.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-03-08,GeoCartography + T7&GE,Freedom Party of Albania,8.8,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
-2021-03-09,IPSOS + Top Channel,Freedom Party of Albania,4.6,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-03-09,MRB + Euronews Albania,Freedom Party of Albania,7.6,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
+2021-03-09,IPSOS + Top Channel,Freedom Party of Albania,4.6,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-03-17,Piepoli + Report TV,Freedom Party of Albania,4.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-03-22,NOTO Sondaggi + Ora News,Freedom Party of Albania,6.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-03-28,Piepoli + Report TV,Freedom Party of Albania,4.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
-2021-03-31,IPSOS + Top Channel,Freedom Party of Albania,5.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-03-31,MRB + Euronews Albania,Freedom Party of Albania,5.2,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
+2021-03-31,IPSOS + Top Channel,Freedom Party of Albania,5.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-06,NOTO Sondaggi + Ora News,Freedom Party of Albania,6.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-09,Smith Research & Consulting,Freedom Party of Albania,11.3,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-15,MRB + Euronews Albania,Freedom Party of Albania,5.8,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
-2021-04-19,Flame Tree Advisors + Syri TV,Freedom Party of Albania,9.4,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-19,NOTO Sondaggi + Ora News,Freedom Party of Albania,4.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
+2021-04-19,Flame Tree Advisors + Syri TV,Freedom Party of Albania,9.4,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-20,IPSOS + Top Channel,Freedom Party of Albania,3.6,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-23,Smith Research & Consulting,Freedom Party of Albania,10.4,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2021-04-28,Angi Ricerche + ABC News Albania,Freedom Party of Albania,1.6,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
-2021-11-27,Piepoli + Report TV,Freedom Party of Albania,2.0,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2022-02-25,MRB-Hellas + Euronews Albania,Freedom Party of Albania,1.3,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2024-10-17,Eduard Zaloshnja + Report TV,Freedom Party of Albania,1.5,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
 2025-01-30,MRB-Hellas + Euronews Albania,Freedom Party of Albania,1.7,Centre,Social democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Freedom_Party_of_Albania
@@ -265,6 +265,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2017-06-04,American Eye,"Party for Justice, Integration and Unity",7.1,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2017-06-07,IPR + Ora News,"Party for Justice, Integration and Unity",1.5,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2017-06-19,IPR + Ora News,"Party for Justice, Integration and Unity",1.8,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
+2020-11-27,Piepoli + Report TV,"Party for Justice, Integration and Unity",1.0,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2021-01-13,MRB + Euronews Albania,"Party for Justice, Integration and Unity",1.5,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2021-01-22,Piepoli + Report TV,"Party for Justice, Integration and Unity",2.0,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2021-02-12,MRB + Euronews Albania,"Party for Justice, Integration and Unity",1.6,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
@@ -272,7 +273,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2021-02-18,Piepoli + Report TV,"Party for Justice, Integration and Unity",2.0,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2021-02-23,NOTO Sondaggi + Ora News,"Party for Justice, Integration and Unity",1.0,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2021-03-09,MRB + Euronews Albania,"Party for Justice, Integration and Unity",1.3,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
-2021-11-27,Piepoli + Report TV,"Party for Justice, Integration and Unity",1.0,Right-wing,Cham issue,"https://en.wikipedia.org/wiki/Party_for_Justice,_Integration_and_Unity"
 2017-05-30,IPR + Ora News,Sfida për Shqipërinë,1.0,Centre to centre-right,Populism Direct democracy,https://en.wikipedia.org/wiki/Sfida_p%C3%ABr_Shqip%C3%ABrin%C3%AB
 2017-05-30,IPR + Ora News,Sfida për Shqipërinë,1.5,Centre to centre-right,Populism Direct democracy,https://en.wikipedia.org/wiki/Sfida_p%C3%ABr_Shqip%C3%ABrin%C3%AB
 2017-06-07,IPR + Ora News,Sfida për Shqipërinë,0.3,Centre to centre-right,Populism Direct democracy,https://en.wikipedia.org/wiki/Sfida_p%C3%ABr_Shqip%C3%ABrin%C3%AB
@@ -331,6 +331,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2017-06-04,American Eye,Socialist Party of Albania,46.1,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2017-06-07,IPR + Ora News,Socialist Party of Albania,45.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2017-06-19,IPR + Ora News,Socialist Party of Albania,48.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
+2020-11-27,Piepoli + Report TV,Socialist Party of Albania,53.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-01-13,MRB + Euronews Albania,Socialist Party of Albania,41.8,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-01-22,Piepoli + Report TV,Socialist Party of Albania,48.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-02-12,MRB + Euronews Albania,Socialist Party of Albania,39.9,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
@@ -338,18 +339,18 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2021-02-18,Piepoli + Report TV,Socialist Party of Albania,47.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-02-23,NOTO Sondaggi + Ora News,Socialist Party of Albania,41.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-03-08,GeoCartography + T7&GE,Socialist Party of Albania,45.25,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
-2021-03-09,IPSOS + Top Channel,Socialist Party of Albania,48.7,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-03-09,MRB + Euronews Albania,Socialist Party of Albania,41.3,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
+2021-03-09,IPSOS + Top Channel,Socialist Party of Albania,48.7,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-03-17,Piepoli + Report TV,Socialist Party of Albania,47.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-03-22,NOTO Sondaggi + Ora News,Socialist Party of Albania,44.5,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-03-28,Piepoli + Report TV,Socialist Party of Albania,47.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
-2021-03-31,IPSOS + Top Channel,Socialist Party of Albania,48.4,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-03-31,MRB + Euronews Albania,Socialist Party of Albania,43.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
+2021-03-31,IPSOS + Top Channel,Socialist Party of Albania,48.4,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-06,NOTO Sondaggi + Ora News,Socialist Party of Albania,44.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-09,Smith Research & Consulting,Socialist Party of Albania,42.5,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-15,MRB + Euronews Albania,Socialist Party of Albania,43.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
-2021-04-19,Flame Tree Advisors + Syri TV,Socialist Party of Albania,42.1,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-19,NOTO Sondaggi + Ora News,Socialist Party of Albania,43.5,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
+2021-04-19,Flame Tree Advisors + Syri TV,Socialist Party of Albania,42.1,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-20,IPSOS + Top Channel,Socialist Party of Albania,48.1,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-23,Smith Research & Consulting,Socialist Party of Albania,42.4,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-04-24,McLaughlin + Top Channel Albania,Socialist Party of Albania,50.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
@@ -371,7 +372,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2021-05-05,Piepoli Italy + Report TV,Socialist Party of Albania,54.1,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-05-05,Piepoli Italy + Report TV,Socialist Party of Albania,46.2,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2021-05-05,Piepoli Italy + Report TV,Socialist Party of Albania,48.8,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
-2021-11-27,Piepoli + Report TV,Socialist Party of Albania,53.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2022-02-13,Eduart Zaloshnja + Report TV,Socialist Party of Albania,46.0,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2022-02-25,MRB-Hellas + Euronews Albania,Socialist Party of Albania,46.2,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
 2022-04-03,MRB-Hellas + Euronews Albania,Socialist Party of Albania,47.4,Centre-left to Left-wing,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Socialist_Party_of_Albania
