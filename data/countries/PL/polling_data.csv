@@ -898,7 +898,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2023-01-23,Kantar Public,Civic Coalition,31.0,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2023-01-23,Social Changes / wPolityce.pl,Civic Coalition,30.0,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2023-01-23,"United Surveys / DGP, RMF",Civic Coalition,27.4,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
-2023-01-26,"SW Research / ""Rz""",Civic Coalition,17.4,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2023-01-27,Estymator / DoRzeczy.pl,Civic Coalition,28.8,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2023-01-29,Pollster / SE.pl,Civic Coalition,29.02,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2023-01-30,Social Changes / wPolityce.pl,Civic Coalition,29.0,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
@@ -1477,6 +1476,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Civic Coalition,31.83,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2026-11-22,United Surveys / WP.pl,Civic Coalition,30.9,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2026-11-29,IBRiS / Onet,Civic Coalition,30.3,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
+2026-11-30,Social Changes / wPolsce24,Civic Coalition,31.9,Centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Coalition_(Poland)
 2015-11-18,Millward Brown,Civic Platform,22.0,Centre-right,Liberal conservatism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Platform
 2015-11-19,IPSOS / TVP,Civic Platform,18.0,Centre-right,Liberal conservatism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Platform
 2015-11-27,Estymator Archived 2016-01-29 at the Wayback Machine,Civic Platform,16.0,Centre-right,Liberal conservatism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Civic_Platform
@@ -2993,6 +2993,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Confederation Liberty and Independence,13.55,Far-right,Right-wing populism Economic liberalism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Confederation_Liberty_and_Independence
 2026-11-22,United Surveys / WP.pl,Confederation Liberty and Independence,13.9,Far-right,Right-wing populism Economic liberalism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Confederation_Liberty_and_Independence
 2026-11-29,IBRiS / Onet,Confederation Liberty and Independence,12.8,Far-right,Right-wing populism Economic liberalism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Confederation_Liberty_and_Independence
+2026-11-30,Social Changes / wPolsce24,Confederation Liberty and Independence,11.1,Far-right,Right-wing populism Economic liberalism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Confederation_Liberty_and_Independence
 2025-05-28,Research Partner,Confederation of the Polish Crown,5.2,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
 2025-05-29,Social Changes / Radio Wnet,Confederation of the Polish Crown,4.0,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
 2025-06-06,Pollster / NCZAS,Confederation of the Polish Crown,6.9,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
@@ -3188,6 +3189,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Confederation of the Polish Crown,6.16,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
 2026-11-22,United Surveys / WP.pl,Confederation of the Polish Crown,10.0,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
 2026-11-29,IBRiS / Onet,Confederation of the Polish Crown,9.0,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
+2026-11-30,Social Changes / wPolsce24,Confederation of the Polish Crown,7.8,Far-right,Ultranationalism Traditionalist Catholicism Ultraconservatism Hard Euroscepticism Enthronement,https://en.wikipedia.org/wiki/Confederation_of_the_Polish_Crown
 2015-12-17,Millward Brown,Democratic Left Alliance,4.0,Centre-left,Social democracy Pro-Europeanism Atlanticism,https://en.wikipedia.org/wiki/Democratic_Left_Alliance_(Poland)
 2016-01-09,PressMix,Democratic Left Alliance,1.0,Centre-left,Social democracy Pro-Europeanism Atlanticism,https://en.wikipedia.org/wiki/Democratic_Left_Alliance_(Poland)
 2016-01-14,Millward Brown,Democratic Left Alliance,5.0,Centre-left,Social democracy Pro-Europeanism Atlanticism,https://en.wikipedia.org/wiki/Democratic_Left_Alliance_(Poland)
@@ -3480,6 +3482,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Development Plus,4.4,Centre-right,Christian democracy Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Development_Plus
 2026-11-22,United Surveys / WP.pl,Development Plus,5.9,Centre-right,Christian democracy Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Development_Plus
 2026-11-29,IBRiS / Onet,Development Plus,6.0,Centre-right,Christian democracy Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Development_Plus
+2026-11-30,Social Changes / wPolsce24,Development Plus,4.8,Centre-right,Christian democracy Conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Development_Plus
 2015-11-18,Millward Brown,Kukiz'15,7.0,Right-wing,Right-wing populism Direct democracy,https://en.wikipedia.org/wiki/Kukiz%2715
 2015-11-19,IPSOS / TVP,Kukiz'15,10.0,Right-wing,Right-wing populism Direct democracy,https://en.wikipedia.org/wiki/Kukiz%2715
 2015-11-27,Estymator Archived 2016-01-29 at the Wayback Machine,Kukiz'15,8.0,Right-wing,Right-wing populism Direct democracy,https://en.wikipedia.org/wiki/Kukiz%2715
@@ -4705,6 +4708,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Law and Justice,23.74,Right-wing,National conservatism Paternalistic conservatism Right-wing populism,https://en.wikipedia.org/wiki/Law_and_Justice_(Poland)
 2026-11-22,United Surveys / WP.pl,Law and Justice,17.7,Right-wing,National conservatism Paternalistic conservatism Right-wing populism,https://en.wikipedia.org/wiki/Law_and_Justice_(Poland)
 2026-11-29,IBRiS / Onet,Law and Justice,17.5,Right-wing,National conservatism Paternalistic conservatism Right-wing populism,https://en.wikipedia.org/wiki/Law_and_Justice_(Poland)
+2026-11-30,Social Changes / wPolsce24,Law and Justice,26.0,Right-wing,National conservatism Paternalistic conservatism Right-wing populism,https://en.wikipedia.org/wiki/Law_and_Justice_(Poland)
 2015-11-18,Millward Brown,Modern,9.0,Centre to centre-right,Liberalism Neoliberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Modern_(political_party)
 2015-11-19,IPSOS / TVP,Modern,10.0,Centre to centre-right,Liberalism Neoliberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Modern_(political_party)
 2015-11-27,Estymator Archived 2016-01-29 at the Wayback Machine,Modern,17.0,Centre to centre-right,Liberalism Neoliberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Modern_(political_party)
@@ -5710,6 +5714,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Partia Razem,4.26,Centre-left to left-wing,Social democracy Social liberalism Democratic socialism Pro-Europeanism,https://en.wikipedia.org/wiki/Left_Together
 2026-11-22,United Surveys / WP.pl,Partia Razem,3.7,Centre-left to left-wing,Social democracy Social liberalism Democratic socialism Pro-Europeanism,https://en.wikipedia.org/wiki/Left_Together
 2026-11-29,IBRiS / Onet,Partia Razem,3.2,Centre-left to left-wing,Social democracy Social liberalism Democratic socialism Pro-Europeanism,https://en.wikipedia.org/wiki/Left_Together
+2026-11-30,Social Changes / wPolsce24,Partia Razem,4.4,Centre-left to left-wing,Social democracy Social liberalism Democratic socialism Pro-Europeanism,https://en.wikipedia.org/wiki/Left_Together
 2020-07-04,IBRiS / Onet,Poland 2050,11.9,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
 2020-07-09,Pollster / SE.pl,Poland 2050,12.12,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
 2020-08-12,Kantar Public,Poland 2050,5.0,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
@@ -6505,6 +6510,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Poland 2050,1.98,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
 2026-11-22,United Surveys / WP.pl,Poland 2050,0.7,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
 2026-11-29,IBRiS / Onet,Poland 2050,0.6,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
+2026-11-30,Social Changes / wPolsce24,Poland 2050,1.8,Centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/Poland_2050
 2019-07-24,Social Changes / wpolityce.pl,Polish Coalition,11.4,Centre-right,Christian democracy Conservatism,https://en.wikipedia.org/wiki/Polish_Coalition
 2019-07-31,Social Changes / wpolityce.pl,Polish Coalition,9.2,Centre-right,Christian democracy Conservatism,https://en.wikipedia.org/wiki/Polish_Coalition
 2019-08-07,Social Changes / wpolityce.pl,Polish Coalition,9.3,Centre-right,Christian democracy Conservatism,https://en.wikipedia.org/wiki/Polish_Coalition
@@ -7718,6 +7724,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",Polish People's Party,5.04,Right-wing,Conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/Polish_People%27s_Party
 2026-11-22,United Surveys / WP.pl,Polish People's Party,4.4,Right-wing,Conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/Polish_People%27s_Party
 2026-11-29,IBRiS / Onet,Polish People's Party,5.3,Right-wing,Conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/Polish_People%27s_Party
+2026-11-30,Social Changes / wPolsce24,Polish People's Party,2.5,Right-wing,Conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/Polish_People%27s_Party
 2019-07-24,Social Changes / wpolityce.pl,The Left,10.6,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
 2019-07-31,Social Changes / wpolityce.pl,The Left,11.0,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
 2019-08-07,Social Changes / wpolityce.pl,The Left,14.9,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
@@ -8986,6 +8993,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-19,"Pollster / ""SE.pl""",The Left,8.53,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
 2026-11-22,United Surveys / WP.pl,The Left,6.2,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
 2026-11-29,IBRiS / Onet,The Left,7.1,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
+2026-11-30,Social Changes / wPolsce24,The Left,7.8,Centre-left,Social democracy Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/The_Left_(Poland)
 2023-01-31,32.9,There is One Poland,1.8,Right-wing to far-right,Vaccine hesitancy Climate change denial Traditional Catholicism Anti-abortion Hard Euroscepticism,https://en.wikipedia.org/wiki/There_is_One_Poland
 2023-09-14,CBOS,There is One Poland,1.0,Right-wing to far-right,Vaccine hesitancy Climate change denial Traditional Catholicism Anti-abortion Hard Euroscepticism,https://en.wikipedia.org/wiki/There_is_One_Poland
 2023-09-20,IBRiS / Onet,There is One Poland,0.2,Right-wing to far-right,Vaccine hesitancy Climate change denial Traditional Catholicism Anti-abortion Hard Euroscepticism,https://en.wikipedia.org/wiki/There_is_One_Poland
