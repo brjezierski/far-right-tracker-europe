@@ -73,7 +73,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 12.22
+      "latestSupport": 12.690000000000001
     },
     "AT": {
       "country": "Austria",
@@ -85,7 +85,7 @@
       "activeParties": [
         "Freedom Party of Austria"
       ],
-      "latestSupport": 39.0
+      "latestSupport": 39.6
     },
     "MD": {
       "country": "Moldova",
@@ -345,15 +345,13 @@
       "parties": [
         "Latvia First",
         "National Alliance",
-        "National Power Unity",
-        "Rising Sun for Latvia"
+        "National Power Unity"
       ],
       "activeParties": [
         "Latvia First",
-        "National Alliance",
-        "Rising Sun for Latvia"
+        "National Alliance"
       ],
-      "latestSupport": 22.720000000000002
+      "latestSupport": 14.9
     },
     "CH": {
       "country": "Switzerland",
@@ -407,7 +405,7 @@
         "Rassemblement National",
         "Reconquête"
       ],
-      "latestSupport": 36.379999999999995
+      "latestSupport": 36.48
     },
     "ME": {
       "country": "Montenegro",
@@ -572,5 +570,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-05T04:14:42Z"
+  "updatedAt": "2026-12-06T03:51:42Z"
 }
