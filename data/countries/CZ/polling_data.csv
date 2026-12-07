@@ -361,6 +361,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2021-04-30,Kantar CZ,ANO 2011,20.0,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2021-05-04,Median Archived 7 May 2021 at the Wayback Machine,ANO 2011,21.0,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2021-05-10,Phoenix Research,ANO 2011,21.2,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
+2021-05-17,22.0,ANO 2011,34.0,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2021-05-19,26.5,ANO 2011,29.5,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2021-05-19,Sanep,ANO 2011,22.4,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2021-05-21,21.0,ANO 2011,27.0,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
@@ -599,6 +600,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,ANO 2011,29.5,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2026-10-31,Median,ANO 2011,32.0,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2026-11-03,NMS,ANO 2011,29.9,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
+2026-12-01,STEM,ANO 2011,31.6,Right-wing,Right-wing populism National conservatism,https://en.wikipedia.org/wiki/ANO_2011
 2021-04-17,26.7,Alliance for the Future,2.6,Centre-right,Conservative liberalism Green politics Pro-Europeanism,https://en.wikipedia.org/wiki/Alliance_for_the_Future_(Czech_Republic)
 2021-05-10,Phoenix Research,Alliance for the Future,1.5,Centre-right,Conservative liberalism Green politics Pro-Europeanism,https://en.wikipedia.org/wiki/Alliance_for_the_Future_(Czech_Republic)
 2021-05-17,22.0,Alliance for the Future,12.0,Centre-right,Conservative liberalism Green politics Pro-Europeanism,https://en.wikipedia.org/wiki/Alliance_for_the_Future_(Czech_Republic)
@@ -994,6 +996,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,Civic Democratic Party,12.5,Centre-right,Conservatism,https://en.wikipedia.org/wiki/Civic_Democratic_Party_(Czech_Republic)
 2026-10-31,Median,Civic Democratic Party,10.5,Centre-right,Conservatism,https://en.wikipedia.org/wiki/Civic_Democratic_Party_(Czech_Republic)
 2026-11-03,NMS,Civic Democratic Party,10.5,Centre-right,Conservatism,https://en.wikipedia.org/wiki/Civic_Democratic_Party_(Czech_Republic)
+2026-12-01,STEM,Civic Democratic Party,10.7,Centre-right,Conservatism,https://en.wikipedia.org/wiki/Civic_Democratic_Party_(Czech_Republic)
 2013-11-13,5–13 Nov,Communist Party of Bohemia and Moravia,17.2,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
 2013-11-18,11–18 Nov,Communist Party of Bohemia and Moravia,18.0,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
 2013-12-09,2–9 Dec,Communist Party of Bohemia and Moravia,17.0,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
@@ -1548,6 +1551,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-06,STEM,Communist Party of Bohemia and Moravia,1.8,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
 2026-10-31,Median,Communist Party of Bohemia and Moravia,2.5,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
 2026-11-03,NMS,Communist Party of Bohemia and Moravia,2.2,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
+2026-12-01,STEM,Communist Party of Bohemia and Moravia,1.7,Left-wing to far-left,Communism Anti-capitalism Euroscepticism Social conservatism,https://en.wikipedia.org/wiki/Communist_Party_of_Bohemia_and_Moravia
 2013-11-13,5–13 Nov,Czech Pirate Party,3.7,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
 2013-11-18,11–18 Nov,Czech Pirate Party,2.5,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
 2013-12-09,2–9 Dec,Czech Pirate Party,2.2,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
@@ -2188,6 +2192,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,Czech Pirate Party,7.5,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
 2026-10-31,Median,Czech Pirate Party,7.5,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
 2026-11-03,NMS,Czech Pirate Party,6.6,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
+2026-12-01,STEM,Czech Pirate Party,6.4,Centre to centre-left,Pirate politics Liberalism Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Czech_Pirate_Party
 2021-04-01,919,Czech Sovereignty of Social Democracy,6.2,Left-wing,Social democracy (nominal) [ citation needed ] Left-wing nationalism Euroscepticism Anti-immigration,https://en.wikipedia.org/wiki/Czech_Sovereignty_of_Social_Democracy
 2021-04-17,26.7,Czech Sovereignty of Social Democracy,32.2,Left-wing,Social democracy (nominal) [ citation needed ] Left-wing nationalism Euroscepticism Anti-immigration,https://en.wikipedia.org/wiki/Czech_Sovereignty_of_Social_Democracy
 2021-05-17,22.0,Czech Sovereignty of Social Democracy,32.0,Left-wing,Social democracy (nominal) [ citation needed ] Left-wing nationalism Euroscepticism Anti-immigration,https://en.wikipedia.org/wiki/Czech_Sovereignty_of_Social_Democracy
@@ -3028,6 +3033,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,Freedom and Direct Democracy,5.5,Far-right,Right-wing populism Nationalism Anti-immigration Hard Euroscepticism Neo-fascism,https://en.wikipedia.org/wiki/Freedom_and_Direct_Democracy
 2026-10-31,Median,Freedom and Direct Democracy,8.5,Far-right,Right-wing populism Nationalism Anti-immigration Hard Euroscepticism Neo-fascism,https://en.wikipedia.org/wiki/Freedom_and_Direct_Democracy
 2026-11-03,NMS,Freedom and Direct Democracy,7.0,Far-right,Right-wing populism Nationalism Anti-immigration Hard Euroscepticism Neo-fascism,https://en.wikipedia.org/wiki/Freedom_and_Direct_Democracy
+2026-12-01,STEM,Freedom and Direct Democracy,7.7,Far-right,Right-wing populism Nationalism Anti-immigration Hard Euroscepticism Neo-fascism,https://en.wikipedia.org/wiki/Freedom_and_Direct_Democracy
 2013-11-13,5–13 Nov,Green Party,2.9,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
 2013-11-18,11–18 Nov,Green Party,3.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
 2013-12-09,2–9 Dec,Green Party,3.1,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
@@ -3357,6 +3363,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-05,NMS,Green Party,0.9,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
 2026-10-06,STEM,Green Party,2.1,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
 2026-11-03,NMS,Green Party,1.7,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
+2026-12-01,STEM,Green Party,1.8,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Green_Party_(Czech_Republic)
 2013-11-13,5–13 Nov,KDU-ČSL,6.7,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
 2013-11-18,11–18 Nov,KDU-ČSL,7.0,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
 2013-12-09,2–9 Dec,KDU-ČSL,6.7,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
@@ -3740,6 +3747,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,KDU-ČSL,4.0,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
 2026-10-31,Median,KDU-ČSL,4.0,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
 2026-11-03,NMS,KDU-ČSL,4.2,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
+2026-12-01,STEM,KDU-ČSL,5.4,Centre to centre-right,Christian democracy Social conservatism,https://en.wikipedia.org/wiki/KDU-%C4%8CSL
 2026-01-07,STEM,"Law, Respect, Expertise",1.1,,,
 2026-02-17,NMS,"Law, Respect, Expertise",1.6,,,
 2026-03-16,STEM,"Law, Respect, Expertise",1.0,,,
@@ -3753,6 +3761,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-06,STEM,"Law, Respect, Expertise",1.8,,,
 2026-10-31,Median,"Law, Respect, Expertise",2.0,,,
 2026-11-03,NMS,"Law, Respect, Expertise",1.3,,,
+2026-12-01,STEM,"Law, Respect, Expertise",1.7,,,
 2014-04-09,3–9 Apr,Mayors and Independents,1.2,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
 2014-10-20,16–20 Oct,Mayors and Independents,3.2,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
 2014-11-12,6–12 Nov,Mayors and Independents,3.2,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
@@ -4167,6 +4176,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,Mayors and Independents,23.5,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
 2026-10-31,Median,Mayors and Independents,18.5,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
 2026-11-03,NMS,Mayors and Independents,17.8,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
+2026-12-01,STEM,Mayors and Independents,17.2,Centre to centre-right,Localism Liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Mayors_and_Independents
 2024-06-30,STEM,Motorists for Themselves,2.7,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
 2024-08-08,NMS,Motorists for Themselves,4.1,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
 2024-09-08,STEM,Motorists for Themselves,2.6,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
@@ -4291,6 +4301,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,Motorists for Themselves,4.5,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
 2026-10-31,Median,Motorists for Themselves,3.0,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
 2026-11-03,NMS,Motorists for Themselves,5.9,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
+2026-12-01,STEM,Motorists for Themselves,3.5,Right-wing to far-right,Right-wing populism National conservatism Anti-environmentalism Euroscepticism Klausism,https://en.wikipedia.org/wiki/Motorists_for_Themselves
 2026-02-17,NMS,Our Czechia,4.7,,,
 2026-02-27,Kantar,Our Czechia,3.5,,,
 2026-03-10,NMS,Our Czechia,2.6,,,
@@ -4318,6 +4329,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,Our Czechia,3.0,,,
 2026-10-31,Median,Our Czechia,3.0,,,
 2026-11-03,NMS,Our Czechia,4.7,,,
+2026-12-01,STEM,Our Czechia,1.8,,,
 2020-10-25,Sanep,Pirates and Mayors,24.5,Centre,Liberalism Progressivism Decentralization Environmentalism Direct democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Pirates_and_Mayors
 2021-01-10,Phoenix Research Archived 15 January 2021 at the Wayback Machine,Pirates and Mayors,19.3,Centre,Liberalism Progressivism Decentralization Environmentalism Direct democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Pirates_and_Mayors
 2021-01-19,Ipsos,Pirates and Mayors,23.2,Centre,Liberalism Progressivism Decentralization Environmentalism Direct democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Pirates_and_Mayors
@@ -5206,6 +5218,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-09-07,STEM,Stačilo!,1.5,Left-wing to far-left,Left-wing nationalism Left-wing populism Social conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sta%C4%8Dilo!
 2026-09-12,Ipsos,Stačilo!,1.8,Left-wing to far-left,Left-wing nationalism Left-wing populism Social conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sta%C4%8Dilo!
 2026-10-06,STEM,Stačilo!,1.5,Left-wing to far-left,Left-wing nationalism Left-wing populism Social conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sta%C4%8Dilo!
+2026-12-01,STEM,Stačilo!,1.7,Left-wing to far-left,Left-wing nationalism Left-wing populism Social conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sta%C4%8Dilo!
 2013-11-13,5–13 Nov,Svobodní,2.0,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
 2013-11-18,11–18 Nov,Svobodní,1.0,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
 2013-12-09,2–9 Dec,Svobodní,1.5,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
@@ -5406,6 +5419,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-05,NMS,Svobodní,1.3,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
 2026-10-06,STEM,Svobodní,1.3,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
 2026-11-03,NMS,Svobodní,1.3,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
+2026-12-01,STEM,Svobodní,1.5,Right-wing,Classical liberalism Right-libertarianism Libertarian conservatism Liberal conservatism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Svobodn%C3%AD
 2013-11-13,5–13 Nov,TOP 09,11.8,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
 2013-11-18,11–18 Nov,TOP 09,9.0,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
 2013-12-09,2–9 Dec,TOP 09,10.9,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
@@ -5790,6 +5804,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-10-30,Kantar,TOP 09,2.5,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
 2026-10-31,Median,TOP 09,2.5,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
 2026-11-03,NMS,TOP 09,2.8,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
+2026-12-01,STEM,TOP 09,2.7,Centre-right,Liberal conservatism Liberalism Christian democracy Pro-Europeanism,https://en.wikipedia.org/wiki/TOP_09
 2019-06-17,CVVM,Tricolour,1.0,Right-wing to far-right,National conservatism Ultraconservatism Social conservatism Fiscal conservatism Laissez-faire capitalism Klausism Hard Euroscepticism,https://en.wikipedia.org/wiki/Tricolour_Citizens%27_Movement
 2019-06-26,Kantar TNS,Tricolour,3.0,Right-wing to far-right,National conservatism Ultraconservatism Social conservatism Fiscal conservatism Laissez-faire capitalism Klausism Hard Euroscepticism,https://en.wikipedia.org/wiki/Tricolour_Citizens%27_Movement
 2019-08-26,Median,Tricolour,2.0,Right-wing to far-right,National conservatism Ultraconservatism Social conservatism Fiscal conservatism Laissez-faire capitalism Klausism Hard Euroscepticism,https://en.wikipedia.org/wiki/Tricolour_Citizens%27_Movement

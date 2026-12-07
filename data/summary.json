@@ -73,7 +73,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 12.690000000000001
+      "latestSupport": 12.75
     },
     "AT": {
       "country": "Austria",
@@ -275,7 +275,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.28
+      "latestSupport": 39.379999999999995
     },
     "LU": {
       "country": "Luxembourg",
@@ -327,7 +327,7 @@
         "Homeland Movement",
         "The Bridge"
       ],
-      "latestSupport": 14.22
+      "latestSupport": 14.18
     },
     "AM": {
       "country": "Armenia",
@@ -382,15 +382,12 @@
       "country": "Spain",
       "iso2": "ES",
       "parties": [
-        "Catalan Alliance",
-        "Se Acabó La Fiesta",
         "Vox"
       ],
       "activeParties": [
-        "Se Acabó La Fiesta",
         "Vox"
       ],
-      "latestSupport": 17.82
+      "latestSupport": 15.97
     },
     "FR": {
       "country": "France",
@@ -405,7 +402,7 @@
         "Rassemblement National",
         "Reconquête"
       ],
-      "latestSupport": 36.48
+      "latestSupport": 36.230000000000004
     },
     "ME": {
       "country": "Montenegro",
@@ -542,7 +539,7 @@
         "Svobodní",
         "Tricolour"
       ],
-      "latestSupport": 44.24
+      "latestSupport": 44.379999999999995
     },
     "SK": {
       "country": "Slovakia",
@@ -570,5 +567,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-06T03:51:42Z"
+  "updatedAt": "2026-12-07T04:13:05Z"
 }
