@@ -60,6 +60,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-23,Forsa,#cite note-2,25.0,,,
 2026-11-26,Forschungsgruppe Wahlen,#cite note-2,16.0,,,
 2026-11-30,Forsa,#cite note-2,26.0,,,
+2026-12-07,Forsa,#cite note-2,28.0,,,
 2013-09-26,Forschungsgruppe Wahlen,Alliance 90/The Greens,7.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
 2013-09-26,Emnid,Alliance 90/The Greens,7.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
 2013-09-27,Forsa,Alliance 90/The Greens,8.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
@@ -3545,7 +3546,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,Alliance 90/The Greens,14.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
 2026-12-02,Infratest dimap,Alliance 90/The Greens,16.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
 2026-12-04,INSA,Alliance 90/The Greens,15.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
+2026-12-07,Forsa,Alliance 90/The Greens,16.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
 2026-12-07,GMS,Alliance 90/The Greens,16.0,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
+2026-12-07,INSA,Alliance 90/The Greens,14.5,Centre-left,Green politics Social liberalism,https://en.wikipedia.org/wiki/Alliance_90/The_Greens
 2013-09-26,Forschungsgruppe Wahlen,Alternative for Germany,5.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
 2013-09-26,Emnid,Alternative for Germany,6.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
 2013-09-27,Forsa,Alternative for Germany,5.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
@@ -7036,7 +7039,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,Alternative for Germany,29.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
 2026-12-02,Infratest dimap,Alternative for Germany,27.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
 2026-12-04,INSA,Alternative for Germany,28.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
+2026-12-07,Forsa,Alternative for Germany,26.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
 2026-12-07,GMS,Alternative for Germany,28.0,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
+2026-12-07,INSA,Alternative for Germany,28.5,Far-right,Völkisch nationalism Right-wing populism National conservatism Euroscepticism,https://en.wikipedia.org/wiki/Alternative_for_Germany
 2013-09-26,Forschungsgruppe Wahlen,CDU/CSU,43.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
 2013-09-26,Emnid,CDU/CSU,43.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
 2013-09-27,Forsa,CDU/CSU,42.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
@@ -10487,7 +10492,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,CDU/CSU,19.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
 2026-12-02,Infratest dimap,CDU/CSU,20.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
 2026-12-04,INSA,CDU/CSU,20.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
+2026-12-07,Forsa,CDU/CSU,21.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
 2026-12-07,GMS,CDU/CSU,21.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
+2026-12-07,INSA,CDU/CSU,20.0,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/CDU/CSU
 2017-10-09,INSA,Christian Democratic Union of Germany,25.7,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
 2017-10-16,INSA Archived 2017-11-18 at the Wayback Machine,Christian Democratic Union of Germany,26.7,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
 2017-10-23,INSA Archived 2017-11-18 at the Wayback Machine,Christian Democratic Union of Germany,28.1,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
@@ -10962,6 +10969,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-16,INSA,Christian Democratic Union of Germany,14.3,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
 2026-11-23,INSA,Christian Democratic Union of Germany,14.9,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
 2026-11-30,INSA,Christian Democratic Union of Germany,14.8,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
+2026-12-07,INSA,Christian Democratic Union of Germany,15.4,Centre-right,Christian democracy Conservatism ( German ),https://en.wikipedia.org/wiki/Christian_Democratic_Union_of_Germany
 2017-10-09,INSA,Christian Social Union in Bavaria,6.3,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
 2017-10-16,INSA Archived 2017-11-18 at the Wayback Machine,Christian Social Union in Bavaria,5.3,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
 2017-10-23,INSA Archived 2017-11-18 at the Wayback Machine,Christian Social Union in Bavaria,4.9,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
@@ -11435,6 +11443,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-16,INSA,Christian Social Union in Bavaria,4.7,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
 2026-11-23,INSA,Christian Social Union in Bavaria,4.6,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
 2026-11-30,INSA,Christian Social Union in Bavaria,4.7,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
+2026-12-07,INSA,Christian Social Union in Bavaria,4.6,Centre-right,Christian democracy Conservatism ( German ) Regionalism,https://en.wikipedia.org/wiki/Christian_Social_Union_in_Bavaria
 2013-09-26,Forschungsgruppe Wahlen,Die Linke,10.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
 2013-09-26,Emnid,Die Linke,9.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
 2013-09-27,Forsa,Die Linke,9.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
@@ -14897,7 +14906,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,Die Linke,9.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
 2026-12-02,Infratest dimap,Die Linke,11.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
 2026-12-04,INSA,Die Linke,10.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
+2026-12-07,Forsa,Die Linke,10.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
 2026-12-07,GMS,Die Linke,10.0,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
+2026-12-07,INSA,Die Linke,9.5,Left-wing,Democratic socialism Left-wing populism,https://en.wikipedia.org/wiki/The_Left_(Germany)
 2013-09-26,Forschungsgruppe Wahlen,Free Democratic Party,3.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
 2013-09-26,Emnid,Free Democratic Party,3.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
 2013-09-27,Forsa,Free Democratic Party,4.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
@@ -18368,7 +18379,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,Free Democratic Party,5.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
 2026-12-02,Infratest dimap,Free Democratic Party,3.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
 2026-12-04,INSA,Free Democratic Party,4.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
+2026-12-07,Forsa,Free Democratic Party,4.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
 2026-12-07,GMS,Free Democratic Party,3.0,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
+2026-12-07,INSA,Free Democratic Party,4.5,Centre-right,Liberalism ( German ),https://en.wikipedia.org/wiki/Free_Democratic_Party_(Germany)
 2021-05-05,Infratest dimap,Free Voters,3.0,Centre-right,Regionalism Liberal conservatism,https://en.wikipedia.org/wiki/Free_Voters
 2021-05-20,Forschungsgruppe Wahlen,Free Voters,3.0,Centre-right,Regionalism Liberal conservatism,https://en.wikipedia.org/wiki/Free_Voters
 2021-06-09,Forschungsgruppe Wahlen,Free Voters,3.0,Centre-right,Regionalism Liberal conservatism,https://en.wikipedia.org/wiki/Free_Voters
@@ -19310,6 +19323,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,Sahra Wagenknecht Alliance,4.0,Left-wing to far-left,Left-wing populism Left-wing nationalism Socialism Left-conservatism Cultural conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sahra_Wagenknecht_Alliance
 2026-12-04,INSA,Sahra Wagenknecht Alliance,3.0,Left-wing to far-left,Left-wing populism Left-wing nationalism Socialism Left-conservatism Cultural conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sahra_Wagenknecht_Alliance
 2026-12-07,GMS,Sahra Wagenknecht Alliance,2.0,Left-wing to far-left,Left-wing populism Left-wing nationalism Socialism Left-conservatism Cultural conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sahra_Wagenknecht_Alliance
+2026-12-07,INSA,Sahra Wagenknecht Alliance,3.0,Left-wing to far-left,Left-wing populism Left-wing nationalism Socialism Left-conservatism Cultural conservatism Euroscepticism,https://en.wikipedia.org/wiki/Sahra_Wagenknecht_Alliance
 2013-09-26,Forschungsgruppe Wahlen,Social Democratic Party of Germany,26.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
 2013-09-26,Emnid,Social Democratic Party of Germany,26.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
 2013-09-27,Forsa,Social Democratic Party of Germany,25.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
@@ -22802,4 +22816,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-01,pollytix,Social Democratic Party of Germany,16.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
 2026-12-02,Infratest dimap,Social Democratic Party of Germany,13.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
 2026-12-04,INSA,Social Democratic Party of Germany,15.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
+2026-12-07,Forsa,Social Democratic Party of Germany,14.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
 2026-12-07,GMS,Social Democratic Party of Germany,13.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany
+2026-12-07,INSA,Social Democratic Party of Germany,14.5,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Social_Democratic_Party_of_Germany

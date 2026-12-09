@@ -9,7 +9,7 @@
       "activeParties": [
         "Alternative for Germany"
       ],
-      "latestSupport": 27.8
+      "latestSupport": 27.7
     },
     "FI": {
       "country": "Finland",
@@ -73,7 +73,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 13.07
+      "latestSupport": 13.12
     },
     "AT": {
       "country": "Austria",
@@ -178,7 +178,7 @@
         "Confederation of the Polish Crown",
         "Law and Justice"
       ],
-      "latestSupport": 42.19
+      "latestSupport": 41.769999999999996
     },
     "IS": {
       "country": "Iceland",
@@ -378,7 +378,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 25.799999999999997
+      "latestSupport": 25.0
     },
     "ES": {
       "country": "Spain",
@@ -569,5 +569,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-08T08:09:14Z"
+  "updatedAt": "2026-12-09T07:38:43Z"
 }
