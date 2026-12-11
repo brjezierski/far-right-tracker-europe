@@ -73,7 +73,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 13.009999999999998
+      "latestSupport": 13.090000000000002
     },
     "AT": {
       "country": "Austria",
@@ -178,7 +178,7 @@
         "Confederation of the Polish Crown",
         "Law and Justice"
       ],
-      "latestSupport": 41.099999999999994
+      "latestSupport": 41.8
     },
     "IS": {
       "country": "Iceland",
@@ -257,7 +257,7 @@
       "activeParties": [
         "Chega"
       ],
-      "latestSupport": 25.48
+      "latestSupport": 26.03
     },
     "IT": {
       "country": "Italy",
@@ -275,7 +275,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.72
+      "latestSupport": 39.660000000000004
     },
     "LU": {
       "country": "Luxembourg",
@@ -376,7 +376,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 25.4
+      "latestSupport": 25.8
     },
     "ES": {
       "country": "Spain",
@@ -567,5 +567,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-10T11:13:58Z"
+  "updatedAt": "2026-12-11T12:02:49Z"
 }
