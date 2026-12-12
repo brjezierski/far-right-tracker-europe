@@ -9,7 +9,7 @@
       "activeParties": [
         "Alternative for Germany"
       ],
-      "latestSupport": 27.7
+      "latestSupport": 27.9
     },
     "FI": {
       "country": "Finland",
@@ -73,7 +73,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 13.090000000000002
+      "latestSupport": 13.5
     },
     "AT": {
       "country": "Austria",
@@ -85,7 +85,7 @@
       "activeParties": [
         "Freedom Party of Austria"
       ],
-      "latestSupport": 39.6
+      "latestSupport": 39.4
     },
     "MD": {
       "country": "Moldova",
@@ -178,7 +178,7 @@
         "Confederation of the Polish Crown",
         "Law and Justice"
       ],
-      "latestSupport": 41.8
+      "latestSupport": 41.870000000000005
     },
     "IS": {
       "country": "Iceland",
@@ -275,7 +275,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.660000000000004
+      "latestSupport": 39.480000000000004
     },
     "LU": {
       "country": "Luxembourg",
@@ -376,7 +376,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 25.8
+      "latestSupport": 25.900000000000002
     },
     "ES": {
       "country": "Spain",
@@ -539,7 +539,7 @@
         "Svobodní",
         "Tricolour"
       ],
-      "latestSupport": 44.42
+      "latestSupport": 44.52
     },
     "SK": {
       "country": "Slovakia",
@@ -567,5 +567,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-11T12:02:49Z"
+  "updatedAt": "2026-12-12T12:18:02Z"
 }
