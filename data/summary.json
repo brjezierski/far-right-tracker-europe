@@ -153,7 +153,7 @@
         "Fidesz-KDNP",
         "Our Homeland Movement"
       ],
-      "latestSupport": 32.3
+      "latestSupport": 30.9
     },
     "MK": {
       "country": "North Macedonia",
@@ -178,7 +178,7 @@
         "Confederation of the Polish Crown",
         "Law and Justice"
       ],
-      "latestSupport": 41.870000000000005
+      "latestSupport": 43.12
     },
     "IS": {
       "country": "Iceland",
@@ -233,7 +233,7 @@
       "activeParties": [
         "Sweden Democrats"
       ],
-      "latestSupport": 22.27
+      "latestSupport": 27.47
     },
     "EE": {
       "country": "Estonia",
@@ -257,7 +257,7 @@
       "activeParties": [
         "Chega"
       ],
-      "latestSupport": 26.03
+      "latestSupport": 26.77
     },
     "IT": {
       "country": "Italy",
@@ -275,7 +275,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.71
+      "latestSupport": 39.690000000000005
     },
     "LU": {
       "country": "Luxembourg",
@@ -376,7 +376,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 25.97
+      "latestSupport": 25.27
     },
     "ES": {
       "country": "Spain",
@@ -566,5 +566,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-14T10:39:58Z"
+  "updatedAt": "2026-12-15T16:35:48Z"
 }
