@@ -35,7 +35,7 @@
         "New Welfare Party",
         "Victory Party"
       ],
-      "latestSupport": 54.49
+      "latestSupport": 51.080000000000005
     },
     "UA": {
       "country": "Ukraine",
@@ -153,7 +153,7 @@
         "Rassemblement National",
         "Reconquête"
       ],
-      "latestSupport": 36.27
+      "latestSupport": 36.07
     },
     "CH": {
       "country": "Switzerland",
@@ -324,7 +324,7 @@
         "Motorists for Themselves",
         "Svobodní"
       ],
-      "latestSupport": 43.76
+      "latestSupport": 43.760000000000005
     },
     "GR": {
       "country": "Greece",
@@ -484,7 +484,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.629999999999995
+      "latestSupport": 39.6
     },
     "MK": {
       "country": "North Macedonia",
@@ -499,15 +499,18 @@
       "parties": [
         "Croatian Growth",
         "Croatian Sovereignists",
+        "Home and National Rally",
         "Homeland Movement",
         "Independents for Croatia",
         "The Bridge"
       ],
       "activeParties": [
+        "Croatian Sovereignists",
+        "Home and National Rally",
         "Homeland Movement",
         "The Bridge"
       ],
-      "latestSupport": 15.0
+      "latestSupport": 14.18
     },
     "DE": {
       "country": "Germany",
@@ -518,7 +521,7 @@
       "activeParties": [
         "Alternative for Germany"
       ],
-      "latestSupport": 27.88
+      "latestSupport": 28.21
     },
     "BG": {
       "country": "Bulgaria",
@@ -565,5 +568,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-17T03:13:21Z"
+  "updatedAt": "2026-12-18T02:07:00Z"
 }
