@@ -127,7 +127,7 @@
       "activeParties": [
         "Sweden Democrats"
       ],
-      "latestSupport": 27.47
+      "latestSupport": 23.64
     },
     "ME": {
       "country": "Montenegro",
@@ -341,9 +341,10 @@
       "activeParties": [
         "Greek Solution",
         "Niki",
+        "Spartans",
         "Voice of Reason"
       ],
-      "latestSupport": 13.5
+      "latestSupport": 13.43
     },
     "ES": {
       "country": "Spain",
@@ -484,7 +485,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.6
+      "latestSupport": 39.97
     },
     "MK": {
       "country": "North Macedonia",
@@ -568,5 +569,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-18T02:07:00Z"
+  "updatedAt": "2026-12-19T02:03:11Z"
 }
