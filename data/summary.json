@@ -180,7 +180,7 @@
         "JA21",
         "Party for Freedom"
       ],
-      "latestSupport": 45.09
+      "latestSupport": 43.480000000000004
     },
     "LT": {
       "country": "Lithuania",
@@ -341,10 +341,9 @@
       "activeParties": [
         "Greek Solution",
         "Niki",
-        "Spartans",
         "Voice of Reason"
       ],
-      "latestSupport": 13.67
+      "latestSupport": 12.379999999999999
     },
     "ES": {
       "country": "Spain",
@@ -487,7 +486,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 39.97
+      "latestSupport": 40.050000000000004
     },
     "MK": {
       "country": "North Macedonia",
@@ -524,7 +523,7 @@
       "activeParties": [
         "Alternative for Germany"
       ],
-      "latestSupport": 28.21
+      "latestSupport": 28.73
     },
     "BG": {
       "country": "Bulgaria",
@@ -567,9 +566,9 @@
       "activeParties": [
         "Chega"
       ],
-      "latestSupport": 26.77
+      "latestSupport": 26.39
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-21T02:01:51Z"
+  "updatedAt": "2026-12-22T03:48:54Z"
 }
