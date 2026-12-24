@@ -148,7 +148,7 @@
         "Revival",
         "Velichie"
       ],
-      "latestSupport": 13.06
+      "latestSupport": 13.020000000000001
     },
     "DE": {
       "country": "Germany",
@@ -299,7 +299,7 @@
         "Se Acabó La Fiesta",
         "Vox"
       ],
-      "latestSupport": 14.95
+      "latestSupport": 15.190000000000001
     },
     "CZ": {
       "country": "Czech Republic",
@@ -427,7 +427,7 @@
         "Homeland Movement",
         "The Bridge"
       ],
-      "latestSupport": 14.18
+      "latestSupport": 14.68
     },
     "GB": {
       "country": "United Kingdom",
@@ -441,7 +441,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 24.67
+      "latestSupport": 24.47
     },
     "IT": {
       "country": "Italy",
@@ -459,7 +459,7 @@
         "Lega",
         "National Future"
       ],
-      "latestSupport": 40.050000000000004
+      "latestSupport": 39.89
     },
     "GR": {
       "country": "Greece",
@@ -478,7 +478,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 12.040000000000001
+      "latestSupport": 11.8
     },
     "RS": {
       "country": "Serbia",
@@ -570,5 +570,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-23T03:18:08Z"
+  "updatedAt": "2026-12-24T03:09:27Z"
 }
