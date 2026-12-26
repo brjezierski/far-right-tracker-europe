@@ -16,7 +16,7 @@
         "Confederation of the Polish Crown",
         "Law and Justice"
       ],
-      "latestSupport": 41.89
+      "latestSupport": 41.95
     },
     "TR": {
       "country": "Turkey",
@@ -343,7 +343,7 @@
         "Niki",
         "Voice of Reason"
       ],
-      "latestSupport": 11.8
+      "latestSupport": 11.58
     },
     "ES": {
       "country": "Spain",
@@ -570,5 +570,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-25T03:01:30Z"
+  "updatedAt": "2026-12-26T02:54:27Z"
 }
