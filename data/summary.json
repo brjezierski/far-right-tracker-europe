@@ -257,7 +257,7 @@
         "Slovenian Democratic Party",
         "Slovenian National Party"
       ],
-      "latestSupport": 31.28
+      "latestSupport": 32.02
     },
     "SK": {
       "country": "Slovakia",
@@ -356,7 +356,7 @@
         "Se Acabó La Fiesta",
         "Vox"
       ],
-      "latestSupport": 15.21
+      "latestSupport": 16.490000000000002
     },
     "AL": {
       "country": "Albania",
@@ -455,7 +455,7 @@
         "Reform UK",
         "Restore Britain"
       ],
-      "latestSupport": 24.67
+      "latestSupport": 24.669999999999998
     },
     "XK": {
       "country": "Kosovo",
@@ -570,5 +570,5 @@
     }
   },
   "parties": {},
-  "updatedAt": "2026-12-27T02:26:37Z"
+  "updatedAt": "2026-12-28T02:49:00Z"
 }

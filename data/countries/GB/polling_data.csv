@@ -4794,6 +4794,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Conservative Party,20.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
 2026-12-14,13– 14 Dec,Conservative Party,21.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
 2026-12-15,11– 15 Dec,Conservative Party,26.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
+2026-12-15,5 Nov – 15 Dec,Conservative Party,23.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
 2026-12-17,16– 17 Dec,Conservative Party,23.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
 2026-12-21,18– 21 Dec,Conservative Party,24.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
 2026-12-21,20– 21 Dec,Conservative Party,22.0,Centre-right to right-wing,Conservatism ( British ) British unionism Economic liberalism,https://en.wikipedia.org/wiki/Conservative_Party_(UK)
@@ -9370,6 +9371,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Green parties in the United Kingdom,10.0,,,
 2026-12-14,13– 14 Dec,Green parties in the United Kingdom,10.0,,,
 2026-12-15,11– 15 Dec,Green parties in the United Kingdom,8.0,,,
+2026-12-15,5 Nov – 15 Dec,Green parties in the United Kingdom,8.0,,,
 2026-12-17,16– 17 Dec,Green parties in the United Kingdom,11.0,,,
 2026-12-21,18– 21 Dec,Green parties in the United Kingdom,8.0,,,
 2026-12-21,20– 21 Dec,Green parties in the United Kingdom,10.0,,,
@@ -14108,6 +14110,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Labour Party,29.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
 2026-12-14,13– 14 Dec,Labour Party,27.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
 2026-12-15,11– 15 Dec,Labour Party,26.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
+2026-12-15,5 Nov – 15 Dec,Labour Party,29.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
 2026-12-17,16– 17 Dec,Labour Party,27.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
 2026-12-21,18– 21 Dec,Labour Party,29.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
 2026-12-21,20– 21 Dec,Labour Party,27.0,Centre-left,Social democracy,https://en.wikipedia.org/wiki/Labour_Party_(UK)
@@ -18784,6 +18787,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Liberal Democrats,9.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
 2026-12-14,13– 14 Dec,Liberal Democrats,12.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
 2026-12-15,11– 15 Dec,Liberal Democrats,9.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
+2026-12-15,5 Nov – 15 Dec,Liberal Democrats,10.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
 2026-12-17,16– 17 Dec,Liberal Democrats,10.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
 2026-12-21,18– 21 Dec,Liberal Democrats,10.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
 2026-12-21,20– 21 Dec,Liberal Democrats,12.0,Centre to centre-left,Liberalism ( British ) Social liberalism Pro-Europeanism,https://en.wikipedia.org/wiki/Liberal_Democrats_(UK)
@@ -20473,6 +20477,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
 2026-12-14,13– 14 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
 2026-12-15,11– 15 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
+2026-12-15,5 Nov – 15 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
 2026-12-17,16– 17 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
 2026-12-21,18– 21 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
 2026-12-21,20– 21 Dec,Plaid Cymru,1.0,Centre-left,Welsh nationalism Welsh independence Social democracy,https://en.wikipedia.org/wiki/Plaid_Cymru
@@ -22344,6 +22349,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Reform UK,22.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
 2026-12-14,13– 14 Dec,Reform UK,21.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
 2026-12-15,11– 15 Dec,Reform UK,19.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
+2026-12-15,5 Nov – 15 Dec,Reform UK,20.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
 2026-12-17,16– 17 Dec,Reform UK,19.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
 2026-12-21,18– 21 Dec,Reform UK,20.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
 2026-12-21,20– 21 Dec,Reform UK,22.0,Right-wing,Right-wing populism Hard Euroscepticism National conservatism,https://en.wikipedia.org/wiki/Reform_UK
@@ -22509,6 +22515,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-10,8– 10 Dec,Restore Britain,3.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
 2026-12-14,13– 14 Dec,Restore Britain,3.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
 2026-12-15,11– 15 Dec,Restore Britain,6.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
+2026-12-15,5 Nov – 15 Dec,Restore Britain,5.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
 2026-12-21,18– 21 Dec,Restore Britain,5.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
 2026-12-21,20– 21 Dec,Restore Britain,5.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
 2026-12-22,18– 22 Dec,Restore Britain,2.0,Right-wing to far-right,,https://en.wikipedia.org/wiki/Restore_Britain
@@ -25244,6 +25251,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-12-11,9– 11 Dec,Scottish National Party,3.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
 2026-12-14,13– 14 Dec,Scottish National Party,3.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
 2026-12-15,11– 15 Dec,Scottish National Party,3.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
+2026-12-15,5 Nov – 15 Dec,Scottish National Party,3.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
 2026-12-17,16– 17 Dec,Scottish National Party,2.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
 2026-12-21,18– 21 Dec,Scottish National Party,3.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
 2026-12-21,20– 21 Dec,Scottish National Party,2.0,Centre-left,Scottish nationalism Scottish independence Social democracy,https://en.wikipedia.org/wiki/Scottish_National_Party
