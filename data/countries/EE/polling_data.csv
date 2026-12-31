@@ -60,7 +60,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Conservative People's Party of Estonia,9.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
 2015-12-01,Dec 2015,Conservative People's Party of Estonia,11.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
 2015-12-01,Dec 2015,Conservative People's Party of Estonia,10.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
-2016-01-30,Jan 2016,Conservative People's Party of Estonia,12.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
+2016-01-31,Jan 2016,Conservative People's Party of Estonia,12.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
 2016-02-29,Feb 2016,Conservative People's Party of Estonia,13.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
 2016-02-29,Feb 2016,Conservative People's Party of Estonia,11.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
 2016-03-29,Mar 2016,Conservative People's Party of Estonia,14.0,Far-right,Ultranationalism Estonian nationalism National conservatism Right-wing populism,https://en.wikipedia.org/wiki/Conservative_People%27s_Party_of_Estonia
@@ -1395,7 +1395,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Estonian Centre Party,23.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
 2015-11-01,Nov 2015,Estonian Centre Party,33.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
 2015-12-01,Dec 2015,Estonian Centre Party,25.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
-2016-01-30,Jan 2016,Estonian Centre Party,26.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
+2016-01-31,Jan 2016,Estonian Centre Party,26.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
 2016-02-29,Feb 2016,Estonian Centre Party,22.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
 2016-02-29,Feb 2016,Estonian Centre Party,29.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
 2016-03-29,Mar 2016,Estonian Centre Party,25.0,Centre,Populism Conservatism,https://en.wikipedia.org/wiki/Estonian_Centre_Party
@@ -2109,7 +2109,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Estonian Free Party,11.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
 2015-12-01,Dec 2015,Estonian Free Party,15.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
 2015-12-01,Dec 2015,Estonian Free Party,13.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
-2016-01-30,Jan 2016,Estonian Free Party,13.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
+2016-01-31,Jan 2016,Estonian Free Party,13.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
 2016-02-29,Feb 2016,Estonian Free Party,16.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
 2016-02-29,Feb 2016,Estonian Free Party,12.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
 2016-03-29,Mar 2016,Estonian Free Party,15.0,Centre-right,Conservatism Conservative liberalism Populism,https://en.wikipedia.org/wiki/Estonian_Free_Party
@@ -3094,7 +3094,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Estonian Reform Party,17.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
 2015-12-01,Dec 2015,Estonian Reform Party,21.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
 2015-12-01,Dec 2015,Estonian Reform Party,20.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
-2016-01-30,Jan 2016,Estonian Reform Party,17.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
+2016-01-31,Jan 2016,Estonian Reform Party,17.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
 2016-02-29,Feb 2016,Estonian Reform Party,22.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
 2016-02-29,Feb 2016,Estonian Reform Party,23.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
 2016-03-29,Mar 2016,Estonian Reform Party,23.0,Centre-right,Liberalism ( Estonian ) Conservative liberalism,https://en.wikipedia.org/wiki/Estonian_Reform_Party
@@ -3808,7 +3808,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Isamaa,8.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
 2015-12-01,Dec 2015,Isamaa,8.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
 2015-12-01,Dec 2015,Isamaa,7.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
-2016-01-30,Jan 2016,Isamaa,7.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
+2016-01-31,Jan 2016,Isamaa,7.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
 2016-02-29,Feb 2016,Isamaa,6.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
 2016-03-29,Mar 2016,Isamaa,6.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
 2016-04-29,Apr 2016,Isamaa,7.0,Centre-right to right-wing,Christian democracy Economic liberalism,https://en.wikipedia.org/wiki/Isamaa
@@ -4929,7 +4929,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Social Democratic Party,13.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
 2015-12-01,Dec 2015,Social Democratic Party,16.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
 2015-12-01,Dec 2015,Social Democratic Party,14.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
-2016-01-30,Jan 2016,Social Democratic Party,13.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
+2016-01-31,Jan 2016,Social Democratic Party,13.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
 2016-02-29,Feb 2016,Social Democratic Party,16.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
 2016-02-29,Feb 2016,Social Democratic Party,12.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
 2016-03-29,Mar 2016,Social Democratic Party,14.0,Centre-left,Social democracy Pro-Europeanism,https://en.wikipedia.org/wiki/Social_Democratic_Party_(Estonia)
@@ -5593,7 +5593,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2015-11-01,Nov 2015,Taavi Rõivas' second cabinet,38.0,,,
 2015-12-01,Dec 2015,Taavi Rõivas' second cabinet,45.0,,,
 2015-12-01,Dec 2015,Taavi Rõivas' second cabinet,41.0,,,
-2016-01-30,Jan 2016,Taavi Rõivas' second cabinet,37.0,,,
+2016-01-31,Jan 2016,Taavi Rõivas' second cabinet,37.0,,,
 2016-02-29,Feb 2016,Taavi Rõivas' second cabinet,44.0,,,
 2016-02-29,Feb 2016,Taavi Rõivas' second cabinet,41.0,,,
 2016-03-29,Mar 2016,Taavi Rõivas' second cabinet,43.0,,,
