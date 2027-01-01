@@ -46,9 +46,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Christian Democratic Movement,7.0,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-02-14,6 Feb-14 Feb,Christian Democratic Movement,6.6,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-02-14,10 Feb-14 Feb,Christian Democratic Movement,9.0,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
+2016-03-01,Mar 2016,Christian Democratic Movement,2.3,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-03-14,10–14 Mar 2016,Christian Democratic Movement,3.9,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-03-16,11–16 Mar 2016,Christian Democratic Movement,4.1,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
-2016-03-31,Mar 2016,Christian Democratic Movement,2.3,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-04-07,4–7 Apr 2016,Christian Democratic Movement,4.4,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-04-29,22–29 Apr 2016,Christian Democratic Movement,3.9,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
 2016-05-09,3–9 May 2016,Christian Democratic Movement,4.3,Centre-right,Christian democracy Social conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Christian_Democratic_Movement
@@ -509,7 +509,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-11-09,NMS,Christian Union,0.6,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2025-12-02,NMS,Christian Union,0.6,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-01-11,NMS,Christian Union,0.6,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
-2026-01-26,,Christian Union,13.1,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-02-08,NMS,Christian Union,0.8,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-03-09,NMS,Christian Union,0.9,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-03-18,AKO,Christian Union,0.2,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
@@ -518,8 +517,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-05-11,Focus,Christian Union,0.4,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-06-08,NMS,Christian Union,0.3,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-07-07,NMS,Christian Union,0.6,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
-2026-07-24,,Christian Union,5.1,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
-2026-07-25,–,Christian Union,4.7,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-08-10,NMS,Christian Union,0.3,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-08-14,AKO,Christian Union,0.3,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
 2026-09-07,Focus,Christian Union,0.4,Right-wing,Christian right National conservatism Social conservatism,https://en.wikipedia.org/wiki/Christian_Union_(Slovakia)
@@ -733,12 +730,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Democrats,5.9,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2025-12-09,Focus,Democrats,5.5,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2025-12-16,AKO,Democrats,5.4,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
-2026-01-08,17.7,Democrats,9.7,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-01-11,NMS,Democrats,5.5,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-01-20,AKO,Democrats,6.3,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-01-20,Ipsos,Democrats,5.2,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
-2026-01-26,,Democrats,7.5,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
-2026-01-26,,Democrats,6.8,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-02-08,NMS,Democrats,5.7,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-02-09,Focus,Democrats,5.6,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-02-09,Focus,Democrats,5.4,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
@@ -763,8 +757,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-07-07,NMS,Democrats,5.1,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-07-08,20.7,Democrats,9.1,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-07-14,AKO,Democrats,5.8,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
-2026-07-24,,Democrats,6.9,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
-2026-07-25,–,Democrats,6.5,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-08-10,NMS,Democrats,4.6,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-08-14,AKO,Democrats,4.3,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
 2026-08-23,Ipsos,Democrats,4.7,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Democrats_(Slovakia)
@@ -824,11 +816,11 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Direction - Social Democracy,34.6,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-02-14,6 Feb-14 Feb,Direction - Social Democracy,38.4,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-02-14,10 Feb-14 Feb,Direction - Social Democracy,32.5,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
+2016-03-01,Mar 2016,Direction - Social Democracy,13.6,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-03-14,10–14 Mar 2016,Direction - Social Democracy,30.0,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-03-14,10–14 Mar 2016,Direction - Social Democracy,54.0,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-03-16,11–16 Mar 2016,Direction - Social Democracy,27.5,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-03-16,11–16 Mar 2016,Direction - Social Democracy,50.0,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
-2016-03-31,Mar 2016,Direction - Social Democracy,13.6,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-04-07,4–7 Apr 2016,Direction - Social Democracy,28.8,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-04-07,4–7 Apr 2016,Direction - Social Democracy,49.0,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2016-04-29,22–29 Apr 2016,Direction - Social Democracy,30.7,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
@@ -1230,12 +1222,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Direction - Social Democracy,18.3,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2025-12-09,Focus,Direction - Social Democracy,17.4,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2025-12-16,AKO,Direction - Social Democracy,17.0,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
-2026-01-08,17.7,Direction - Social Democracy,9.9,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-01-11,NMS,Direction - Social Democracy,17.8,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-01-20,AKO,Direction - Social Democracy,16.9,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-01-20,Ipsos,Direction - Social Democracy,17.6,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
-2026-01-26,,Direction - Social Democracy,4.2,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
-2026-01-26,,Direction - Social Democracy,3.2,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-02-08,NMS,Direction - Social Democracy,17.6,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-02-09,Focus,Direction - Social Democracy,17.7,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-02-09,Focus,Direction - Social Democracy,31.9,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
@@ -1261,8 +1250,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-07-07,NMS,Direction - Social Democracy,15.4,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-07-08,20.7,Direction - Social Democracy,10.4,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-07-14,AKO,Direction - Social Democracy,17.3,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
-2026-07-24,,Direction - Social Democracy,3.5,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
-2026-07-25,–,Direction - Social Democracy,4.4,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-08-10,NMS,Direction - Social Democracy,16.5,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-08-14,AKO,Direction - Social Democracy,17.7,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
 2026-08-23,Ipsos,Direction - Social Democracy,17.9,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism Social conservatism Soft Euroscepticism,https://en.wikipedia.org/wiki/Direction_%E2%80%93_Social_Democracy
@@ -1434,9 +1421,7 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-11-09,NMS,For the People,1.6,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2025-11-28,Ipsos,For the People,1.0,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2025-12-02,NMS,For the People,1.5,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
-2026-01-08,17.7,For the People,2.3,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-01-11,NMS,For the People,2.0,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
-2026-01-26,,For the People,4.2,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-02-08,NMS,For the People,2.3,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-03-09,NMS,For the People,1.6,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-03-18,AKO,For the People,0.3,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
@@ -1450,8 +1435,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-06-08,NMS,For the People,2.9,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-07-07,NMS,For the People,1.9,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-07-08,20.7,For the People,2.3,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
-2026-07-24,,For the People,5.0,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
-2026-07-25,–,For the People,7.2,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-08-10,NMS,For the People,2.2,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-08-23,Ipsos,For the People,1.8,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
 2026-09-07,Focus,For the People,1.6,Centre to centre-right,Liberal conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/For_the_People_(Slovakia)
@@ -1579,11 +1562,11 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Freedom and Solidarity,5.5,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-02-14,6 Feb-14 Feb,Freedom and Solidarity,5.2,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-02-14,10 Feb-14 Feb,Freedom and Solidarity,4.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
+2016-03-01,Mar 2016,Freedom and Solidarity,18.1,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-03-14,10–14 Mar 2016,Freedom and Solidarity,15.9,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-03-14,10–14 Mar 2016,Freedom and Solidarity,29.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-03-16,11–16 Mar 2016,Freedom and Solidarity,12.5,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-03-16,11–16 Mar 2016,Freedom and Solidarity,22.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
-2016-03-31,Mar 2016,Freedom and Solidarity,18.1,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-04-07,4–7 Apr 2016,Freedom and Solidarity,16.2,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-04-07,4–7 Apr 2016,Freedom and Solidarity,28.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2016-04-29,22–29 Apr 2016,Freedom and Solidarity,14.5,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
@@ -1987,8 +1970,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-01-11,NMS,Freedom and Solidarity,6.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-01-20,AKO,Freedom and Solidarity,7.5,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-01-20,Ipsos,Freedom and Solidarity,8.4,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
-2026-01-26,,Freedom and Solidarity,2.7,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
-2026-01-26,,Freedom and Solidarity,3.5,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-02-08,NMS,Freedom and Solidarity,7.4,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-02-09,Focus,Freedom and Solidarity,7.6,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-02-09,Focus,Freedom and Solidarity,7.9,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
@@ -2012,8 +1993,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-06-29,Focus,Freedom and Solidarity,7.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-07-07,NMS,Freedom and Solidarity,8.0,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-07-14,AKO,Freedom and Solidarity,8.8,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
-2026-07-24,,Freedom and Solidarity,2.1,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
-2026-07-25,–,Freedom and Solidarity,3.4,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-08-10,NMS,Freedom and Solidarity,7.4,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-08-14,AKO,Freedom and Solidarity,8.8,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
 2026-08-23,Ipsos,Freedom and Solidarity,8.2,Centre-right,Classical liberalism Conservative liberalism Civil libertarianism,https://en.wikipedia.org/wiki/Freedom_and_Solidarity
@@ -2179,9 +2158,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Hungarian Alliance,3.5,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-02-14,6 Feb-14 Feb,Hungarian Alliance,4.0,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-02-14,10 Feb-14 Feb,Hungarian Alliance,5.0,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
+2016-03-01,Mar 2016,Hungarian Alliance,1.6,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-03-14,10–14 Mar 2016,Hungarian Alliance,4.7,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-03-16,11–16 Mar 2016,Hungarian Alliance,4.3,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
-2016-03-31,Mar 2016,Hungarian Alliance,1.6,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-04-07,4–7 Apr 2016,Hungarian Alliance,3.8,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-04-29,22–29 Apr 2016,Hungarian Alliance,4.2,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2016-05-09,3–9 May 2016,Hungarian Alliance,4.0,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
@@ -2477,7 +2456,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Hungarian Alliance,3.7,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2025-12-09,Focus,Hungarian Alliance,4.0,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2025-12-16,AKO,Hungarian Alliance,3.9,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
-2026-01-08,17.7,Hungarian Alliance,1.9,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-01-11,NMS,Hungarian Alliance,4.6,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-01-20,AKO,Hungarian Alliance,4.3,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-01-20,Ipsos,Hungarian Alliance,3.5,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
@@ -2505,7 +2483,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-06-29,Focus,Hungarian Alliance,3.9,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-07-07,NMS,Hungarian Alliance,4.2,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-07-14,AKO,Hungarian Alliance,2.8,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
-2026-07-25,–,Hungarian Alliance,1.0,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-08-10,NMS,Hungarian Alliance,4.0,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-08-14,AKO,Hungarian Alliance,2.9,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-08-23,Ipsos,Hungarian Alliance,3.4,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
@@ -2523,10 +2500,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-28,AKO,Hungarian Alliance,3.6,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-12-07,NMS,Hungarian Alliance,3.8,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
 2026-12-18,AKO,Hungarian Alliance,4.7,Centre-right,Hungarian minority interests Hungarian nationalism National conservatism Pro-Europeanism,https://en.wikipedia.org/wiki/Hungarian_Alliance_(Slovak_political_party)
-2026-01-26,,Ivan Korčok,4.3,,,
-2026-01-26,,Ivan Korčok,4.4,,,
-2026-07-24,,Ivan Korčok,4.4,,,
-2026-07-25,–,Ivan Korčok,4.5,,,
 2019-12-09,2–9 Dec 2019,Magyar Közösségi Összefogás – Maďarská komunitná spolupatričnosť,4.3,,,
 2019-12-11,7–11 Dec 2019,Magyar Közösségi Összefogás – Maďarská komunitná spolupatričnosť,5.2,,,
 2020-01-09,7–9 Jan 2020,Magyar Közösségi Összefogás – Maďarská komunitná spolupatričnosť,2.5,,,
@@ -2592,11 +2565,11 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Most-Híd,8.2,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-02-14,6 Feb-14 Feb,Most-Híd,9.2,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-02-14,10 Feb-14 Feb,Most-Híd,7.0,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
+2016-03-01,Mar 2016,Most-Híd,2.5,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-03-14,10–14 Mar 2016,Most-Híd,5.3,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-03-14,10–14 Mar 2016,Most-Híd,9.0,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-03-16,11–16 Mar 2016,Most-Híd,5.9,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-03-16,11–16 Mar 2016,Most-Híd,10.0,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
-2016-03-31,Mar 2016,Most-Híd,2.5,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-04-07,4–7 Apr 2016,Most-Híd,6.5,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-04-07,4–7 Apr 2016,Most-Híd,11.0,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
 2016-04-29,22–29 Apr 2016,Most-Híd,6.0,Centre to centre-right,Liberal conservatism Hungarian minority interests Pro-Europeanism,https://en.wikipedia.org/wiki/Most%E2%80%93H%C3%ADd
@@ -2885,11 +2858,11 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2024-09-26,Focus,OĽaNO and Friends,4.1,,,
 2024-10-07,NMS,OĽaNO and Friends,5.2,,,
 2024-10-17,AKO,OĽaNO and Friends,5.9,,,
+2016-03-01,Mar 2016,People's Party Our Slovakia,18.1,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-03-14,10–14 Mar 2016,People's Party Our Slovakia,9.5,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-03-14,10–14 Mar 2016,People's Party Our Slovakia,17.0,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-03-16,11–16 Mar 2016,People's Party Our Slovakia,8.8,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-03-16,11–16 Mar 2016,People's Party Our Slovakia,16.0,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
-2016-03-31,Mar 2016,People's Party Our Slovakia,18.1,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-04-07,4–7 Apr 2016,People's Party Our Slovakia,10.9,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-04-07,4–7 Apr 2016,People's Party Our Slovakia,18.0,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
 2016-04-29,22–29 Apr 2016,People's Party Our Slovakia,9.8,Far-right,Neo-Nazism Neo-fascism Right-wing populism Ultranationalism Anti-Americanism Hard Euroscepticism Russophilia,https://en.wikipedia.org/wiki/People%27s_Party_Our_Slovakia
@@ -3559,7 +3532,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Progressive Slovakia,22.6,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
 2025-12-09,Focus,Progressive Slovakia,21.7,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
 2025-12-16,AKO,Progressive Slovakia,23.6,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
-2026-01-08,17.7,Progressive Slovakia,7.6,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
 2026-01-11,NMS,Progressive Slovakia,20.8,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
 2026-01-20,AKO,Progressive Slovakia,23.2,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
 2026-01-20,Ipsos,Progressive Slovakia,20.5,Centre to centre-left,Liberalism ( Slovak ) Social liberalism Progressivism Pro-Europeanism,https://en.wikipedia.org/wiki/Progressive_Slovakia
@@ -3799,7 +3771,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Republic Movement,11.9,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
 2025-12-09,Focus,Republic Movement,9.3,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
 2025-12-16,AKO,Republic Movement,7.0,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
-2026-01-08,17.7,Republic Movement,6.9,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
 2026-01-11,NMS,Republic Movement,12.9,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
 2026-01-20,AKO,Republic Movement,7.2,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
 2026-01-20,Ipsos,Republic Movement,12.3,Far-right,Neo-fascism National conservatism Right-wing populism Ultranationalism,https://en.wikipedia.org/wiki/Republic_(Slovakia)
@@ -3890,9 +3861,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Slovak Conservative Party,14.0,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-02-14,6 Feb-14 Feb,Slovak Conservative Party,10.4,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-02-14,10 Feb-14 Feb,Slovak Conservative Party,14.5,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
+2016-03-01,Mar 2016,Slovak Conservative Party,0.5,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-03-14,10–14 Mar 2016,Slovak Conservative Party,2.3,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-03-16,11–16 Mar 2016,Slovak Conservative Party,3.6,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
-2016-03-31,Mar 2016,Slovak Conservative Party,0.5,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-04-07,4–7 Apr 2016,Slovak Conservative Party,1.8,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-04-29,22–29 Apr 2016,Slovak Conservative Party,2.0,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
 2016-05-09,3–9 May 2016,Slovak Conservative Party,3.5,Centre to centre-right,Liberal conservatism Christian democracy Social conservatism Economic liberalism,https://en.wikipedia.org/wiki/NETWORK_(Slovak_party)
@@ -4025,11 +3996,11 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Slovak National Party,8.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-02-14,6 Feb-14 Feb,Slovak National Party,9.1,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-02-14,10 Feb-14 Feb,Slovak National Party,10.5,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
+2016-03-01,Mar 2016,Slovak National Party,10.5,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-03-14,10–14 Mar 2016,Slovak National Party,11.9,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-03-14,10–14 Mar 2016,Slovak National Party,21.0,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-03-16,11–16 Mar 2016,Slovak National Party,11.1,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-03-16,11–16 Mar 2016,Slovak National Party,20.0,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
-2016-03-31,Mar 2016,Slovak National Party,10.5,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-04-07,4–7 Apr 2016,Slovak National Party,13.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-04-07,4–7 Apr 2016,Slovak National Party,23.0,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2016-04-29,22–29 Apr 2016,Slovak National Party,12.2,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
@@ -4423,12 +4394,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Slovak National Party,2.2,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2025-12-09,Focus,Slovak National Party,4.3,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2025-12-16,AKO,Slovak National Party,4.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
-2026-01-08,17.7,Slovak National Party,5.6,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-01-11,NMS,Slovak National Party,2.8,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-01-20,AKO,Slovak National Party,4.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-01-20,Ipsos,Slovak National Party,2.4,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
-2026-01-26,,Slovak National Party,2.5,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
-2026-01-26,,Slovak National Party,2.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-02-08,NMS,Slovak National Party,3.0,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-02-09,Focus,Slovak National Party,4.1,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-02-19,AKO,Slovak National Party,4.8,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
@@ -4452,8 +4420,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-06-29,Focus,Slovak National Party,4.2,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-07-07,NMS,Slovak National Party,2.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-07-14,AKO,Slovak National Party,4.8,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
-2026-07-24,,Slovak National Party,2.3,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
-2026-07-25,–,Slovak National Party,2.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-08-10,NMS,Slovak National Party,2.9,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-08-14,AKO,Slovak National Party,4.7,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
 2026-08-23,Ipsos,Slovak National Party,3.0,Right-wing to far-right,Ultranationalism National conservatism Social conservatism Right-wing populism Euroscepticism,https://en.wikipedia.org/wiki/Slovak_National_Party
@@ -4517,11 +4483,11 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2016-02-14,6 Feb-14 Feb,Slovakia,6.1,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-02-14,6 Feb-14 Feb,Slovakia,6.8,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-02-14,10 Feb-14 Feb,Slovakia,5.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
+2016-03-01,Mar 2016,Slovakia,13.4,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-03-14,10–14 Mar 2016,Slovakia,11.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-03-14,10–14 Mar 2016,Slovakia,20.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-03-16,11–16 Mar 2016,Slovakia,10.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-03-16,11–16 Mar 2016,Slovakia,18.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
-2016-03-31,Mar 2016,Slovakia,13.4,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-04-07,4–7 Apr 2016,Slovakia,6.9,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-04-07,4–7 Apr 2016,Slovakia,12.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2016-04-29,22–29 Apr 2016,Slovakia,9.5,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
@@ -4850,12 +4816,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Slovakia,7.6,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2025-12-09,Focus,Slovakia,8.4,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2025-12-16,AKO,Slovakia,8.9,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
-2026-01-08,17.7,Slovakia,4.7,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-01-11,NMS,Slovakia,7.2,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-01-20,AKO,Slovakia,8.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-01-20,Ipsos,Slovakia,8.3,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
-2026-01-26,,Slovakia,7.4,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
-2026-01-26,,Slovakia,6.9,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-02-08,NMS,Slovakia,7.5,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-02-09,Focus,Slovakia,9.7,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-02-09,Focus,Slovakia,12.2,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
@@ -4880,8 +4843,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-07-07,NMS,Slovakia,9.1,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-07-08,20.7,Slovakia,3.3,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-07-14,AKO,Slovakia,8.0,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
-2026-07-24,,Slovakia,6.5,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
-2026-07-25,–,Slovakia,7.3,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-08-10,NMS,Slovakia,8.9,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-08-14,AKO,Slovakia,7.7,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
 2026-08-23,Ipsos,Slovakia,8.4,Centre to centre-right,Populism National conservatism,https://en.wikipedia.org/wiki/Ordinary_People_and_Independent_Personalities
@@ -5119,7 +5080,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,Voice - Social Democracy,6.5,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2025-12-09,Focus,Voice - Social Democracy,8.8,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2025-12-16,AKO,Voice - Social Democracy,9.6,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
-2026-01-08,17.7,Voice - Social Democracy,19.3,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2026-01-11,NMS,Voice - Social Democracy,6.5,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2026-01-20,AKO,Voice - Social Democracy,9.2,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2026-01-20,Ipsos,Voice - Social Democracy,7.3,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
@@ -5164,10 +5124,10 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-11-28,AKO,Voice - Social Democracy,8.1,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2026-12-07,NMS,Voice - Social Democracy,7.8,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
 2026-12-18,AKO,Voice - Social Democracy,8.3,Centre-left to left-wing,Social democracy Left-wing populism Left-wing nationalism,https://en.wikipedia.org/wiki/Voice_%E2%80%93_Social_Democracy
+2016-03-01,Mar 2016,We Are Family,7.6,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2016-03-14,10–14 Mar 2016,We Are Family,4.4,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2016-03-16,11–16 Mar 2016,We Are Family,7.8,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2016-03-16,11–16 Mar 2016,We Are Family,14.0,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
-2016-03-31,Mar 2016,We Are Family,7.6,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2016-04-07,4–7 Apr 2016,We Are Family,5.4,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2016-04-07,4–7 Apr 2016,We Are Family,9.0,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2016-04-29,22–29 Apr 2016,We Are Family,4.2,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
@@ -5562,12 +5522,9 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2025-12-02,NMS,We Are Family,3.9,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2025-12-09,Focus,We Are Family,2.3,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2025-12-16,AKO,We Are Family,2.2,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
-2026-01-08,17.7,We Are Family,1.6,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-01-11,NMS,We Are Family,3.2,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-01-20,AKO,We Are Family,2.3,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-01-20,Ipsos,We Are Family,2.4,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
-2026-01-26,,We Are Family,8.4,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
-2026-01-26,,We Are Family,8.2,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-02-08,NMS,We Are Family,3.5,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-02-09,Focus,We Are Family,2.3,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-02-09,Focus,We Are Family,2.8,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
@@ -5593,8 +5550,6 @@ date,pollster,party,polling_value,political_position,ideology,wikipedia_url
 2026-07-07,NMS,We Are Family,3.5,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-07-08,20.7,We Are Family,2.4,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-07-14,AKO,We Are Family,2.2,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
-2026-07-24,,We Are Family,3.2,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
-2026-07-25,–,We Are Family,4.4,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-08-10,NMS,We Are Family,3.7,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-08-14,AKO,We Are Family,2.7,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
 2026-08-23,Ipsos,We Are Family,2.8,Right-wing to far-right,National conservatism Right-wing populism,https://en.wikipedia.org/wiki/We_Are_Family_(Slovakia)
